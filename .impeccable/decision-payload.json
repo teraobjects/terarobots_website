@@ -1,0 +1,157 @@
+{
+  "title": "Choose the visual world for TeraRobots India",
+  "question": "The roll assigned Kochi Fabrication Blueprint. Keep it, pick an alternate, or re-roll.",
+  "options": [
+    {
+      "id": "assigned",
+      "kind": "assigned",
+      "label": "Kochi Fabrication Blueprint",
+      "kicker": "THE ROLL",
+      "lineage": "Mechanical fabrication drawings, PCB silkscreens, and robotics lab schematics",
+      "thesis": "Treats the site as a live engineering drawing sheet where every service, machine, and lab program is dimensioned and ready to book.",
+      "palette": ["#0C1B2A", "#13293D", "#F4F1EA", "#38BDF8", "#F59E0B"],
+      "materials": ["blueprint vellum", "1px dimension rules", "hardware plates"],
+      "viewport": "Full-bleed blueprint title block (KAKKANAD, KOCHI), bold technical headline, serving robot plate with dimension callouts, and safety-amber WhatsApp CTA.",
+      "risk": "Can feel overly technical for school teachers if student quotes and real lab photography are not foregrounded.",
+      "raised": [
+        {
+          "from": "variable-font-specimen",
+          "raise": "Enormous scale contrast between hero display typography and crisp monospace spec labels."
+        },
+        {
+          "from": "signals-instruments-seven-segment-alarm-clock",
+          "raise": "Strict fixed-slot tabular numeric discipline for equipment specs and lab coordinates."
+        },
+        {
+          "from": "pop-culture-shelf-manga-screentone-page",
+          "raise": "Bold panel-bleed framing where key hardware photography breaks cleanly across grid rules."
+        }
+      ],
+      "comp": ".impeccable/mocks/decision/assigned.png"
+    },
+    {
+      "id": "model-pick",
+      "kind": "pick",
+      "label": "Kochi Lab Spec Manual",
+      "kicker": "IMPECCABLE’S PICK",
+      "lineage": "Modern hardware spec sheets and industrial robotics manuals",
+      "thesis": "Warm engineering paper and graphite ink that put real machines, lab programs, and WhatsApp booking front and center.",
+      "palette": ["#F7F5F0", "#EAE5DC", "#141619", "#E85D24"],
+      "materials": ["warm engineering paper", "hairline rules", "cutout hardware plates"],
+      "viewport": "Split editorial spec header with bold sans headline, serving robot cutout on calibrated plate, and safety-orange WhatsApp booking button.",
+      "risk": "Also the direction most modern hardware and robotics sites land on.",
+      "comp": ".impeccable/mocks/decision/model-pick.png"
+    },
+    {
+      "id": "challenger-brick-manual",
+      "kind": "challenger",
+      "catalogId": "games-toys-physics-play-brick-build-instructions",
+      "label": "Brick Build Instructions",
+      "verdict": "competitive",
+      "lineage": "Numbered exploded-step build booklets on sky-blue pages",
+      "thesis": "Sky-blue instruction spreads with numbered steps and 1:1 hardware callout boxes guiding visitors from lab visit to WhatsApp booking.",
+      "palette": ["#4DA6E0", "#FFFFFF", "#111111", "#D92323", "#F5C400"],
+      "materials": ["sky-blue manual stock", "keyline ink", "stud-grid alignment"],
+      "viewport": "Step 01 sky-blue spread with oversized step numeral, 1:1 equipment callout box, and bold black-ink WhatsApp action.",
+      "case": "Resonates strongly with school/college STEM workshops (audience identification), though slightly playful for B2B prototyping.",
+      "risk": "Can read too toy-like for engineering college faculty or commercial prototyping clients if not grounded in real hardware.",
+      "comp": ".impeccable/mocks/decision/challenger-brick-manual.png",
+      "hero": "https://impeccable.style/worlds/cards/games-toys-physics-play-brick-build-instructions-hero.webp",
+      "board": "https://impeccable.style/worlds/cards/games-toys-physics-play-brick-build-instructions.webp"
+    },
+    {
+      "id": "challenger-variable-specimen",
+      "kind": "challenger",
+      "catalogId": "variable-font-specimen",
+      "label": "Variable Font Specimen",
+      "verdict": "declined",
+      "lineage": "Interactive type foundry specimen sheets",
+      "thesis": "Giant interactive typography with live axis sliders.",
+      "palette": ["#FAFAF8", "#111111", "#FF3B00"],
+      "materials": ["foundry paper", "ink black"],
+      "viewport": "Oversized interactive letterform with axis sliders.",
+      "case": "Type-foundry sliders do not help faculty or students book a robotics lab visit.",
+      "kept": "Enormous scale contrast between hero display typography and crisp monospace spec labels.",
+      "hero": "https://impeccable.style/worlds/cards/variable-font-specimen-hero.webp"
+    },
+    {
+      "id": "challenger-seven-segment",
+      "kind": "challenger",
+      "catalogId": "signals-instruments-seven-segment-alarm-clock",
+      "label": "Seven-Segment Display",
+      "verdict": "declined",
+      "lineage": "LED alarm clocks and scoreboard segment masks",
+      "thesis": "Matte black ground with glowing eight-cell LED segments.",
+      "palette": ["#0B0C0E", "#FF2A2A", "#FFB000"],
+      "materials": ["LED phosphor", "matte housing"],
+      "viewport": "Fixed-slot LED readout grid.",
+      "case": "Segmented LED glyphs hurt readability for multi-paragraph services and campus reflections.",
+      "kept": "Strict fixed-slot tabular numeric discipline for equipment specs and lab coordinates.",
+      "hero": "https://impeccable.style/worlds/cards/signals-instruments-seven-segment-alarm-clock-hero.webp"
+    },
+    {
+      "id": "challenger-dungeon-jcard",
+      "kind": "challenger",
+      "catalogId": "posters-covers-sleeves-dungeon-tape-jcard",
+      "label": "Dungeon Tape J-Card",
+      "verdict": "declined",
+      "lineage": "Photocopied cassette J-cards with blackletter ink",
+      "thesis": "Folded photocopied card with hand-numbered spine.",
+      "palette": ["#ECEAE4", "#222222"],
+      "materials": ["photocopy grain", "folded card"],
+      "viewport": "Crosshatched cover with vertical spine tracklist.",
+      "case": "Photocopied blackletter clashes with a modern robotics, VR, and 3D-printing lab.",
+      "kept": "Compact vertical spine/index numbering that keeps navigation scannable.",
+      "hero": "https://impeccable.style/worlds/cards/posters-covers-sleeves-dungeon-tape-jcard-hero.webp"
+    },
+    {
+      "id": "challenger-manga-screentone",
+      "kind": "challenger",
+      "catalogId": "pop-culture-shelf-manga-screentone-page",
+      "label": "Manga Screentone Page",
+      "verdict": "declined",
+      "lineage": "Weekly newsprint manga spreads with halftone dots",
+      "thesis": "Black ink on newsprint with screentone panels and speed lines.",
+      "palette": ["#F4F2EC", "#111111"],
+      "materials": ["newsprint", "60-line halftone"],
+      "viewport": "Right-to-left comic panel spread.",
+      "case": "Comic-panel reading order obscures the service directory and WhatsApp booking flow.",
+      "kept": "Bold panel-bleed framing where key hardware photography breaks cleanly across grid rules.",
+      "hero": "https://impeccable.style/worlds/cards/pop-culture-shelf-manga-screentone-page-hero.webp"
+    },
+    {
+      "id": "challenger-sleeping-city",
+      "kind": "challenger",
+      "catalogId": "dream-surreal-impossible-worlds-sleeping-city-fold",
+      "label": "Sleeping City Fold",
+      "verdict": "declined",
+      "lineage": "Embroidered night city quilt maps",
+      "thesis": "Night-navy city streets creasing into embroidered blankets.",
+      "palette": ["#0F172A", "#FBBF24", "#E2E8F0"],
+      "materials": ["quilted fabric", "embroidered thread"],
+      "viewport": "Folded night-city map.",
+      "case": "Surreal dream-quilt aesthetics have no connection to physical robotics or industrial visits.",
+      "kept": "Distinct per-section tonal shifts that separate services, equipment, and campus stories cleanly.",
+      "hero": "https://impeccable.style/worlds/cards/dream-surreal-impossible-worlds-sleeping-city-fold-hero.webp"
+    }
+  ],
+  "reroll": {
+    "registers": ["safer", "bolder"]
+  },
+  "buildPath": {
+    "value": "comp",
+    "toggle": true
+  },
+  "canon": true,
+  "canonCard": {
+    "kind": "canon",
+    "label": "The category standard",
+    "thesis": "Clean white-and-slate robotics agency landing page, executed at full craft.",
+    "palette": ["#FFFFFF", "#0F172A", "#2563EB"],
+    "materials": ["clean grid", "product photography"],
+    "viewport": "Centered headline, WhatsApp CTA, 3-column services, equipment grid, and visitor quotes.",
+    "risk": "Indistinguishable from standard agency templates by design.",
+    "comp": ".impeccable/mocks/decision/canon.png"
+  },
+  "steer": true
+}

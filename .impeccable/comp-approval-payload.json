@@ -1,0 +1,46 @@
+{
+  "title": "Approve a composition for TeraRobots India",
+  "question": "Pick one of the three Brick Build Instructions comps to lock as the build contract (or steer/combine).",
+  "options": [
+    {
+      "id": "comp-1",
+      "kind": "assigned",
+      "label": "Option 1 — Step 01 Split Spread",
+      "kicker": "DECISION COMP",
+      "lineage": "Classic Step 01 sky-blue header + 1:1 delivery bot callout",
+      "thesis": "Top nav bar, Step 01 sky-blue split hero with 1:1 delivery robot callout on the right, and Step 02 white equipment callouts below.",
+      "palette": ["#4DA6E0", "#FFFFFF", "#111111", "#E53935", "#FFCD00"],
+      "materials": ["sky-blue manual stock", "keyline ink", "1:1 callout frames"],
+      "viewport": "Step 01 split hero with Book Lab Visit on WhatsApp CTA and 1:1 delivery robot callout.",
+      "risk": "Most conventional top-nav + split-hero structure of the three.",
+      "comp": ".impeccable/mocks/decision/challenger-brick-manual.png"
+    },
+    {
+      "id": "comp-2",
+      "kind": "grounded",
+      "label": "Option 2 — Left Inventory Rail + Exploded Bot",
+      "kicker": "VARIATION 02",
+      "lineage": "Vertical parts-inventory sidebar + centered exploded delivery robot",
+      "thesis": "Left white navigation and lab-inventory rail (1x Delivery Bot, 1x KAT VR, 2x Racing Rigs, 4x 3D Printers) beside an exploded Step 01 sky-blue spread.",
+      "palette": ["#4DA6E0", "#FFFFFF", "#111111", "#E53935", "#FFCD00"],
+      "materials": ["sky-blue manual stock", "parts-inventory rail", "exploded callouts"],
+      "viewport": "Persistent left inventory rail with exploded delivery robot and Step 02 capability cards below.",
+      "risk": "Left rail narrows the hero canvas on smaller laptop widths before collapsing on mobile.",
+      "comp": ".impeccable/mocks/comp-2.png"
+    },
+    {
+      "id": "comp-3",
+      "kind": "grounded",
+      "label": "Option 3 — Two-Page Open Spread",
+      "kicker": "VARIATION 03",
+      "lineage": "Open two-page instruction booklet with center gutter & colossal 01",
+      "thesis": "Open two-page booklet divided by a center gutter: colossal Step 01 + WhatsApp CTA on the left, combined Delivery Bot + KAT VR 1:1 plate on the right.",
+      "palette": ["#4DA6E0", "#FFFFFF", "#111111", "#E53935", "#FFCD00"],
+      "materials": ["two-page spread", "center gutter rule", "dual-machine 1:1 plate"],
+      "viewport": "Two-page booklet spread with colossal 01 and dual-machine hardware plate, Step 02 4-column strip below.",
+      "risk": "Dual-machine plate requires careful plate sizing so both machines stay crisp.",
+      "comp": ".impeccable/mocks/comp-3.png"
+    }
+  ],
+  "steer": true
+}

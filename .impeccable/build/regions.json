@@ -1,0 +1,128 @@
+{
+  "allowUncovered": true,
+  "regions": [
+    {
+      "id": "brand-mark",
+      "kind": "chrome",
+      "box": { "x": 0.025, "y": 0.015, "w": 0.21, "h": 0.07 },
+      "note": "Geometric cube icon and TeraRobots India wordmark in top header"
+    },
+    {
+      "id": "nav-links",
+      "kind": "chrome",
+      "box": { "x": 0.30, "y": 0.02, "w": 0.40, "h": 0.06 },
+      "note": "Primary navigation links: Equipment, Capabilities, Lab Programs, Contact"
+    },
+    {
+      "id": "header-cta",
+      "kind": "control",
+      "box": { "x": 0.80, "y": 0.015, "w": 0.17, "h": 0.068 },
+      "note": "Brick-red Book on WhatsApp button with white border and icon"
+    },
+    {
+      "id": "hero-step-num",
+      "kind": "text",
+      "box": { "x": 0.045, "y": 0.13, "w": 0.16, "h": 0.21 },
+      "snap": false,
+      "note": "Colossal ink-black step numeral 01"
+    },
+    {
+      "id": "hero-location-badge",
+      "kind": "control",
+      "box": { "x": 0.055, "y": 0.355, "w": 0.125, "h": 0.045 },
+      "note": "Build-yellow pill badge reading KAKKANAD, KOCHI"
+    },
+    {
+      "id": "hero-headline",
+      "kind": "text",
+      "box": { "x": 0.052, "y": 0.41, "w": 0.36, "h": 0.17 },
+      "snap": false,
+      "note": "Bold black display headline: Build With Real Robots in Kochi"
+    },
+    {
+      "id": "hero-subcopy",
+      "kind": "text",
+      "box": { "x": 0.052, "y": 0.585, "w": 0.35, "h": 0.085 },
+      "snap": false,
+      "note": "Two-line body copy: Hands-on robotics lab for school field trips and college industrial visits."
+    },
+    {
+      "id": "hero-cta",
+      "kind": "control",
+      "box": { "x": 0.055, "y": 0.688, "w": 0.212, "h": 0.068 },
+      "note": "Brick-red primary button reading Book Lab Visit on WhatsApp"
+    },
+    {
+      "id": "plate-badge",
+      "kind": "control",
+      "box": { "x": 0.538, "y": 0.168, "w": 0.145, "h": 0.045 },
+      "note": "Build-yellow pill tag reading 1:1 FLOOR HARDWARE inside the hardware frame"
+    },
+    {
+      "id": "hardware-plate",
+      "kind": "plate",
+      "box": { "x": 0.545, "y": 0.215, "w": 0.415, "h": 0.515 },
+      "note": "Isometric technical illustration of white three-tray delivery robot and KAT VR omnidirectional treadmill rig with dashed assembly arrows on white ground"
+    },
+    {
+      "id": "step2-label",
+      "kind": "text",
+      "box": { "x": 0.035, "y": 0.85, "w": 0.07, "h": 0.115 },
+      "snap": false,
+      "note": "STEP 02 label in bottom-left white strip"
+    },
+    {
+      "id": "equip-1-icon",
+      "kind": "plate",
+      "box": { "x": 0.138, "y": 0.852, "w": 0.055, "h": 0.105 },
+      "note": "Line-art isometric icon of KAT VR treadmill rig"
+    },
+    {
+      "id": "equip-1-text",
+      "kind": "text",
+      "box": { "x": 0.20, "y": 0.875, "w": 0.10, "h": 0.07 },
+      "snap": false,
+      "note": "KAT VR and 360° Walk Rig label"
+    },
+    {
+      "id": "equip-2-icon",
+      "kind": "plate",
+      "box": { "x": 0.33, "y": 0.852, "w": 0.06, "h": 0.105 },
+      "note": "Line-art isometric icon of Racing Simulator cockpit"
+    },
+    {
+      "id": "equip-2-text",
+      "kind": "text",
+      "box": { "x": 0.395, "y": 0.875, "w": 0.145, "h": 0.07 },
+      "snap": false,
+      "note": "Racing Simulators and Force-Feedback Cockpit label"
+    },
+    {
+      "id": "equip-3-icon",
+      "kind": "plate",
+      "box": { "x": 0.568, "y": 0.852, "w": 0.055, "h": 0.105 },
+      "note": "Line-art isometric icon of enclosed 3D Printer"
+    },
+    {
+      "id": "equip-3-text",
+      "kind": "text",
+      "box": { "x": 0.628, "y": 0.875, "w": 0.125, "h": 0.07 },
+      "snap": false,
+      "codeDrawn": true,
+      "note": "Card title and subtitle text for FDM printers"
+    },
+    {
+      "id": "equip-4-icon",
+      "kind": "plate",
+      "box": { "x": 0.775, "y": 0.852, "w": 0.06, "h": 0.105 },
+      "note": "Line-art isometric icon of Ride-on Electric Car"
+    },
+    {
+      "id": "equip-4-text",
+      "kind": "text",
+      "box": { "x": 0.84, "y": 0.875, "w": 0.135, "h": 0.07 },
+      "snap": false,
+      "note": "Ride-on EV and Electric Drive Platform label"
+    }
+  ]
+}

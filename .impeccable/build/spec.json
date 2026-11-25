@@ -1,0 +1,1279 @@
+{
+  "tool": "comp-spec",
+  "version": 1,
+  "createdAt": "2026-11-25T13:35:07.666Z",
+  "comp": ".impeccable/mocks/comp-3.png",
+  "warnings": [
+    "region equip-3-text: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)"
+  ],
+  "uncoveredInkCells": [
+    "F1",
+    "G1",
+    "J1",
+    "A3",
+    "B3",
+    "A4",
+    "A5",
+    "A6",
+    "A7",
+    "F7",
+    "G7",
+    "H7",
+    "I7",
+    "J7",
+    "B8",
+    "C8",
+    "D8",
+    "E8",
+    "F8",
+    "G8",
+    "H8",
+    "I8",
+    "J8",
+    "C9",
+    "E9",
+    "F9",
+    "G9",
+    "H9",
+    "I9",
+    "J9"
+  ],
+  "compSize": {
+    "width": 1376,
+    "height": 768
+  },
+  "aspect": 1.7917,
+  "orientation": "landscape",
+  "palette": [
+    {
+      "hex": "#95c8f5",
+      "coverage": 0.4633
+    },
+    {
+      "hex": "#f6f7f8",
+      "coverage": 0.3913
+    },
+    {
+      "hex": "#0a0b0e",
+      "coverage": 0.0748
+    },
+    {
+      "hex": "#afb5c2",
+      "coverage": 0.0552
+    },
+    {
+      "hex": "#d73428",
+      "coverage": 0.0153
+    }
+  ],
+  "bands": [
+    {
+      "y": 0.0141,
+      "strength": 0.2723
+    },
+    {
+      "y": 0.0423,
+      "strength": 0.4065
+    },
+    {
+      "y": 0.0986,
+      "strength": 0.3319
+    },
+    {
+      "y": 0.169,
+      "strength": 0.332
+    },
+    {
+      "y": 0.2113,
+      "strength": 0.2222
+    },
+    {
+      "y": 0.4225,
+      "strength": 0.2891
+    },
+    {
+      "y": 0.4789,
+      "strength": 0.4956
+    },
+    {
+      "y": 0.5211,
+      "strength": 0.2915
+    },
+    {
+      "y": 0.5634,
+      "strength": 0.5449
+    },
+    {
+      "y": 0.5915,
+      "strength": 0.2719
+    },
+    {
+      "y": 0.6197,
+      "strength": 0.2823
+    },
+    {
+      "y": 0.6479,
+      "strength": 0.2043
+    },
+    {
+      "y": 0.6901,
+      "strength": 0.4075
+    },
+    {
+      "y": 0.7606,
+      "strength": 0.4065
+    },
+    {
+      "y": 0.8028,
+      "strength": 1
+    },
+    {
+      "y": 0.831,
+      "strength": 0.5202
+    },
+    {
+      "y": 0.8873,
+      "strength": 0.583
+    },
+    {
+      "y": 0.9437,
+      "strength": 0.3658
+    },
+    {
+      "y": 0.9859,
+      "strength": 0.5318
+    }
+  ],
+  "regions": [
+    {
+      "id": "brand-mark",
+      "kind": "chrome",
+      "note": "Geometric cube icon and TeraRobots India wordmark in top header",
+      "grid": null,
+      "box": {
+        "x": 0.025,
+        "y": 0.015,
+        "w": 0.21,
+        "h": 0.07
+      },
+      "px": {
+        "x": 34,
+        "y": 12,
+        "w": 289,
+        "h": 54
+      },
+      "aspect": 5.3519,
+      "palette": [
+        {
+          "hex": "#94c9f6",
+          "coverage": 0.7836
+        },
+        {
+          "hex": "#080a13",
+          "coverage": 0.1159
+        },
+        {
+          "hex": "#a4d2e8",
+          "coverage": 0.0559
+        },
+        {
+          "hex": "#1a3346",
+          "coverage": 0.0268
+        },
+        {
+          "hex": "#8ba4bd",
+          "coverage": 0.0178
+        }
+      ],
+      "detail": {
+        "energy": 50.9128
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "nav-links",
+      "kind": "chrome",
+      "note": "Primary navigation links: Equipment, Capabilities, Lab Programs, Contact",
+      "grid": null,
+      "box": {
+        "x": 0.3,
+        "y": 0.02,
+        "w": 0.4,
+        "h": 0.06
+      },
+      "px": {
+        "x": 413,
+        "y": 15,
+        "w": 550,
+        "h": 46
+      },
+      "aspect": 11.9565,
+      "palette": [
+        {
+          "hex": "#96c8f7",
+          "coverage": 0.8565
+        },
+        {
+          "hex": "#080b1b",
+          "coverage": 0.0529
+        },
+        {
+          "hex": "#a7d3e6",
+          "coverage": 0.0449
+        },
+        {
+          "hex": "#253f51",
+          "coverage": 0.0237
+        },
+        {
+          "hex": "#7998ad",
+          "coverage": 0.0219
+        }
+      ],
+      "detail": {
+        "energy": 41.0666
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "header-cta",
+      "kind": "control",
+      "note": "Brick-red Book on WhatsApp button with white border and icon",
+      "grid": null,
+      "box": {
+        "x": 0.8,
+        "y": 0.015,
+        "w": 0.17,
+        "h": 0.068
+      },
+      "px": {
+        "x": 1101,
+        "y": 12,
+        "w": 234,
+        "h": 52
+      },
+      "aspect": 4.5,
+      "palette": [
+        {
+          "hex": "#d73328",
+          "coverage": 0.6344
+        },
+        {
+          "hex": "#a9cae5",
+          "coverage": 0.1515
+        },
+        {
+          "hex": "#a94a48",
+          "coverage": 0.0817
+        },
+        {
+          "hex": "#be3c35",
+          "coverage": 0.0706
+        },
+        {
+          "hex": "#f8d8d2",
+          "coverage": 0.0619
+        }
+      ],
+      "detail": {
+        "energy": 36.8342
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "hero-step-num",
+      "kind": "text",
+      "note": "Colossal ink-black step numeral 01",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.045,
+        "y": 0.13,
+        "w": 0.16,
+        "h": 0.21
+      },
+      "px": {
+        "x": 62,
+        "y": 100,
+        "w": 220,
+        "h": 161
+      },
+      "aspect": 1.3665,
+      "palette": [
+        {
+          "hex": "#97c8f7",
+          "coverage": 0.5586
+        },
+        {
+          "hex": "#080808",
+          "coverage": 0.406
+        },
+        {
+          "hex": "#b1d7eb",
+          "coverage": 0.0212
+        },
+        {
+          "hex": "#94aebf",
+          "coverage": 0.0081
+        },
+        {
+          "hex": "#303f49",
+          "coverage": 0.0061
+        }
+      ],
+      "detail": {
+        "energy": 12.1235
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": null,
+        "measuredAt": "2026-11-25T13:35:07.801Z",
+        "note": "no separable lettering in the crop; size by the region box"
+      }
+    },
+    {
+      "id": "hero-location-badge",
+      "kind": "control",
+      "note": "Build-yellow pill badge reading KAKKANAD, KOCHI",
+      "grid": null,
+      "box": {
+        "x": 0.055,
+        "y": 0.355,
+        "w": 0.125,
+        "h": 0.045
+      },
+      "px": {
+        "x": 76,
+        "y": 273,
+        "w": 172,
+        "h": 35
+      },
+      "aspect": 4.9143,
+      "palette": [
+        {
+          "hex": "#f7c815",
+          "coverage": 0.6159
+        },
+        {
+          "hex": "#250d08",
+          "coverage": 0.1175
+        },
+        {
+          "hex": "#163736",
+          "coverage": 0.1026
+        },
+        {
+          "hex": "#081719",
+          "coverage": 0.0993
+        },
+        {
+          "hex": "#e7c743",
+          "coverage": 0.0646
+        }
+      ],
+      "detail": {
+        "energy": 51.1425
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "hero-headline",
+      "kind": "text",
+      "note": "Bold black display headline: Build With Real Robots in Kochi",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.052,
+        "y": 0.41,
+        "w": 0.36,
+        "h": 0.17
+      },
+      "px": {
+        "x": 72,
+        "y": 315,
+        "w": 495,
+        "h": 131
+      },
+      "aspect": 3.7786,
+      "palette": [
+        {
+          "hex": "#95caf6",
+          "coverage": 0.6031
+        },
+        {
+          "hex": "#08080a",
+          "coverage": 0.3009
+        },
+        {
+          "hex": "#a8d2e9",
+          "coverage": 0.0648
+        },
+        {
+          "hex": "#759ab3",
+          "coverage": 0.0228
+        },
+        {
+          "hex": "#384f5e",
+          "coverage": 0.0085
+        }
+      ],
+      "detail": {
+        "energy": 62.8495
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 25,
+          "capHeightPx": 47,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6571,
+          "advTall": 0.6409,
+          "advX": 0.6594,
+          "gap": 0.0876,
+          "xRatio": 0.7195,
+          "stemW": 0.2333,
+          "contrast": 1.2471,
+          "serif": 1.0186,
+          "densTall": 0.7072,
+          "densX": 0.6908,
+          "weight": 0.7072
+        },
+        "widthClass": "normal",
+        "weightClass": "black",
+        "chosen": {
+          "family": "Murecho",
+          "weight": 700,
+          "fontSizePx": 64,
+          "source": "index",
+          "fp": {
+            "lines": 1,
+            "glyphs": 25,
+            "capHeightPx": 47,
+            "inkIsDark": true,
+            "allCaps": false,
+            "advance": 0.6596,
+            "advTall": 0.6596,
+            "advX": 0.6702,
+            "gap": 0.1277,
+            "xRatio": 0.7021,
+            "stemW": 0.2305,
+            "contrast": 1.3122,
+            "serif": 1,
+            "densTall": 0.6867,
+            "densX": 0.6666,
+            "weight": 0.6867
+          },
+          "stamp": "b80a643ef647"
+        }
+      }
+    },
+    {
+      "id": "hero-subcopy",
+      "kind": "text",
+      "note": "Two-line body copy: Hands-on robotics lab for school field trips and college industrial visits.",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.052,
+        "y": 0.585,
+        "w": 0.35,
+        "h": 0.085
+      },
+      "px": {
+        "x": 72,
+        "y": 449,
+        "w": 482,
+        "h": 65
+      },
+      "aspect": 7.4154,
+      "palette": [
+        {
+          "hex": "#97caf5",
+          "coverage": 0.8034
+        },
+        {
+          "hex": "#090d20",
+          "coverage": 0.0849
+        },
+        {
+          "hex": "#a5d3e3",
+          "coverage": 0.0583
+        },
+        {
+          "hex": "#8ea5ba",
+          "coverage": 0.0362
+        },
+        {
+          "hex": "#4f697b",
+          "coverage": 0.0172
+        }
+      ],
+      "detail": {
+        "energy": 64.271
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 64,
+          "capHeightPx": 18.9,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.5628,
+          "advTall": 0.3671,
+          "advX": 0.5769,
+          "gap": 0.1311,
+          "xRatio": 0.7335,
+          "stemW": 0.1418,
+          "contrast": 1.0665,
+          "serif": 0.724,
+          "densTall": 0.494,
+          "densX": 0.5299,
+          "weight": 0.494
+        },
+        "widthClass": "condensed",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "hero-cta",
+      "kind": "control",
+      "note": "Brick-red primary button reading Book Lab Visit on WhatsApp",
+      "grid": null,
+      "box": {
+        "x": 0.055,
+        "y": 0.688,
+        "w": 0.212,
+        "h": 0.068
+      },
+      "px": {
+        "x": 76,
+        "y": 528,
+        "w": 292,
+        "h": 52
+      },
+      "aspect": 5.6154,
+      "palette": [
+        {
+          "hex": "#d73428",
+          "coverage": 0.614
+        },
+        {
+          "hex": "#acceeb",
+          "coverage": 0.152
+        },
+        {
+          "hex": "#7a4141",
+          "coverage": 0.1195
+        },
+        {
+          "hex": "#b23d33",
+          "coverage": 0.0637
+        },
+        {
+          "hex": "#f8d9d4",
+          "coverage": 0.0509
+        }
+      ],
+      "detail": {
+        "energy": 40.7765
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "plate-badge",
+      "kind": "control",
+      "note": "Build-yellow pill tag reading 1:1 FLOOR HARDWARE inside the hardware frame",
+      "grid": null,
+      "box": {
+        "x": 0.538,
+        "y": 0.168,
+        "w": 0.145,
+        "h": 0.045
+      },
+      "px": {
+        "x": 740,
+        "y": 129,
+        "w": 200,
+        "h": 35
+      },
+      "aspect": 5.7143,
+      "palette": [
+        {
+          "hex": "#f7c816",
+          "coverage": 0.6243
+        },
+        {
+          "hex": "#f7f8ec",
+          "coverage": 0.1345
+        },
+        {
+          "hex": "#736326",
+          "coverage": 0.1023
+        },
+        {
+          "hex": "#e2c245",
+          "coverage": 0.0731
+        },
+        {
+          "hex": "#210b09",
+          "coverage": 0.0658
+        }
+      ],
+      "detail": {
+        "energy": 53.6598
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "hardware-plate",
+      "kind": "plate",
+      "note": "Isometric technical illustration of white three-tray delivery robot and KAT VR omnidirectional treadmill rig with dashed assembly arrows on white ground",
+      "grid": null,
+      "box": {
+        "x": 0.545,
+        "y": 0.215,
+        "w": 0.415,
+        "h": 0.515
+      },
+      "px": {
+        "x": 750,
+        "y": 165,
+        "w": 571,
+        "h": 396
+      },
+      "aspect": 1.4419,
+      "palette": [
+        {
+          "hex": "#f6f8f8",
+          "coverage": 0.7032
+        },
+        {
+          "hex": "#afb5c3",
+          "coverage": 0.2271
+        },
+        {
+          "hex": "#0e1014",
+          "coverage": 0.0397
+        },
+        {
+          "hex": "#51585f",
+          "coverage": 0.0212
+        },
+        {
+          "hex": "#899292",
+          "coverage": 0.0088
+        }
+      ],
+      "detail": {
+        "energy": 32.2802
+      },
+      "medium": "raster",
+      "plate": "assets/plates/hardware-plate.png",
+      "text": null
+    },
+    {
+      "id": "step2-label",
+      "kind": "text",
+      "note": "STEP 02 label in bottom-left white strip",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.035,
+        "y": 0.85,
+        "w": 0.07,
+        "h": 0.115
+      },
+      "px": {
+        "x": 48,
+        "y": 653,
+        "w": 96,
+        "h": 88
+      },
+      "aspect": 1.0909,
+      "palette": [
+        {
+          "hex": "#f7f8f8",
+          "coverage": 0.69
+        },
+        {
+          "hex": "#090909",
+          "coverage": 0.2526
+        },
+        {
+          "hex": "#4f4f4f",
+          "coverage": 0.0261
+        },
+        {
+          "hex": "#afaeaf",
+          "coverage": 0.0251
+        },
+        {
+          "hex": "#807d80",
+          "coverage": 0.0063
+        }
+      ],
+      "detail": {
+        "energy": 17.8318
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": null,
+        "measuredAt": "2026-11-25T13:35:47.817Z",
+        "note": "no separable lettering in the crop; size by the region box"
+      }
+    },
+    {
+      "id": "equip-1-icon",
+      "kind": "plate",
+      "note": "Line-art isometric icon of KAT VR treadmill rig",
+      "grid": null,
+      "box": {
+        "x": 0.138,
+        "y": 0.852,
+        "w": 0.055,
+        "h": 0.105
+      },
+      "px": {
+        "x": 190,
+        "y": 654,
+        "w": 76,
+        "h": 81
+      },
+      "aspect": 0.9383,
+      "palette": [
+        {
+          "hex": "#f5f7f7",
+          "coverage": 0.7846
+        },
+        {
+          "hex": "#5d5e5f",
+          "coverage": 0.1141
+        },
+        {
+          "hex": "#909292",
+          "coverage": 0.0399
+        },
+        {
+          "hex": "#c7c9c9",
+          "coverage": 0.0314
+        },
+        {
+          "hex": "#2a2b2d",
+          "coverage": 0.03
+        }
+      ],
+      "detail": {
+        "energy": 23.1028
+      },
+      "medium": "raster",
+      "plate": "assets/plates/equip-1-icon.png",
+      "text": null
+    },
+    {
+      "id": "equip-1-text",
+      "kind": "text",
+      "note": "KAT VR and 360° Walk Rig label",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.2,
+        "y": 0.875,
+        "w": 0.1,
+        "h": 0.07
+      },
+      "px": {
+        "x": 275,
+        "y": 672,
+        "w": 138,
+        "h": 54
+      },
+      "aspect": 2.5556,
+      "palette": [
+        {
+          "hex": "#f6f7f7",
+          "coverage": 0.8268
+        },
+        {
+          "hex": "#0a0a0b",
+          "coverage": 0.0835
+        },
+        {
+          "hex": "#808080",
+          "coverage": 0.0467
+        },
+        {
+          "hex": "#bebfc0",
+          "coverage": 0.0233
+        },
+        {
+          "hex": "#313131",
+          "coverage": 0.0197
+        }
+      ],
+      "detail": {
+        "energy": 35.3382
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 4,
+          "capHeightPx": 17.3,
+          "inkIsDark": true,
+          "allCaps": true,
+          "advance": 0.6928,
+          "advTall": 0.6928,
+          "advX": null,
+          "gap": 0.2165,
+          "xRatio": null,
+          "stemW": 0.2326,
+          "contrast": 1.2626,
+          "serif": 0.7375,
+          "densTall": 0.626,
+          "densX": null,
+          "weight": 0.626
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "equip-2-icon",
+      "kind": "plate",
+      "note": "Line-art isometric icon of Racing Simulator cockpit",
+      "grid": null,
+      "box": {
+        "x": 0.33,
+        "y": 0.852,
+        "w": 0.06,
+        "h": 0.105
+      },
+      "px": {
+        "x": 454,
+        "y": 654,
+        "w": 83,
+        "h": 81
+      },
+      "aspect": 1.0247,
+      "palette": [
+        {
+          "hex": "#f7f7f7",
+          "coverage": 0.8394
+        },
+        {
+          "hex": "#444544",
+          "coverage": 0.0576
+        },
+        {
+          "hex": "#a1a1a2",
+          "coverage": 0.0495
+        },
+        {
+          "hex": "#6c6e70",
+          "coverage": 0.0281
+        },
+        {
+          "hex": "#1d1e1e",
+          "coverage": 0.0254
+        }
+      ],
+      "detail": {
+        "energy": 24.5572
+      },
+      "medium": "raster",
+      "plate": "assets/plates/equip-2-icon.png",
+      "text": null
+    },
+    {
+      "id": "equip-2-text",
+      "kind": "text",
+      "note": "Racing Simulators and Force-Feedback Cockpit label",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.395,
+        "y": 0.875,
+        "w": 0.145,
+        "h": 0.07
+      },
+      "px": {
+        "x": 544,
+        "y": 672,
+        "w": 200,
+        "h": 54
+      },
+      "aspect": 3.7037,
+      "palette": [
+        {
+          "hex": "#f6f7f7",
+          "coverage": 0.7462
+        },
+        {
+          "hex": "#0b0b0b",
+          "coverage": 0.1519
+        },
+        {
+          "hex": "#a8a9a9",
+          "coverage": 0.0634
+        },
+        {
+          "hex": "#616162",
+          "coverage": 0.0317
+        },
+        {
+          "hex": "#2e3636",
+          "coverage": 0.0067
+        }
+      ],
+      "detail": {
+        "energy": 70.4333
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 16,
+          "capHeightPx": 18,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6115,
+          "advTall": 0.3197,
+          "advX": 0.6393,
+          "gap": 0.0834,
+          "xRatio": 0.761,
+          "stemW": 0.21,
+          "contrast": 1.1535,
+          "serif": null,
+          "densTall": 0.7447,
+          "densX": 0.6539,
+          "weight": 0.7447
+        },
+        "widthClass": "normal",
+        "weightClass": "black"
+      }
+    },
+    {
+      "id": "equip-3-icon",
+      "kind": "plate",
+      "note": "Line-art isometric icon of enclosed 3D Printer",
+      "grid": null,
+      "box": {
+        "x": 0.568,
+        "y": 0.852,
+        "w": 0.055,
+        "h": 0.105
+      },
+      "px": {
+        "x": 782,
+        "y": 654,
+        "w": 76,
+        "h": 81
+      },
+      "aspect": 0.9383,
+      "palette": [
+        {
+          "hex": "#f5f6f7",
+          "coverage": 0.7861
+        },
+        {
+          "hex": "#363637",
+          "coverage": 0.0904
+        },
+        {
+          "hex": "#9d9e9e",
+          "coverage": 0.0602
+        },
+        {
+          "hex": "#7f8080",
+          "coverage": 0.0331
+        },
+        {
+          "hex": "#bfc2c3",
+          "coverage": 0.0301
+        }
+      ],
+      "detail": {
+        "energy": 34.5467
+      },
+      "medium": "raster",
+      "plate": "assets/plates/equip-3-icon.png",
+      "text": null
+    },
+    {
+      "id": "equip-3-text",
+      "kind": "text",
+      "note": "Card title and subtitle text for FDM printers",
+      "grid": null,
+      "codeDrawn": true,
+      "snap": false,
+      "box": {
+        "x": 0.628,
+        "y": 0.875,
+        "w": 0.125,
+        "h": 0.07
+      },
+      "px": {
+        "x": 864,
+        "y": 672,
+        "w": 172,
+        "h": 54
+      },
+      "aspect": 3.1852,
+      "palette": [
+        {
+          "hex": "#f6f7f7",
+          "coverage": 0.8106
+        },
+        {
+          "hex": "#0d0d0d",
+          "coverage": 0.1106
+        },
+        {
+          "hex": "#888789",
+          "coverage": 0.0423
+        },
+        {
+          "hex": "#babbbe",
+          "coverage": 0.0192
+        },
+        {
+          "hex": "#454545",
+          "coverage": 0.0173
+        }
+      ],
+      "detail": {
+        "energy": 48.6394
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 25,
+          "capHeightPx": 15.2,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6148,
+          "advTall": 0.657,
+          "advX": 0.6148,
+          "gap": 0.1118,
+          "xRatio": 0.749,
+          "stemW": 0.177,
+          "contrast": 1.0571,
+          "serif": 0.608,
+          "densTall": 0.5698,
+          "densX": 0.5846,
+          "weight": 0.5698
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "equip-4-icon",
+      "kind": "plate",
+      "note": "Line-art isometric icon of Ride-on Electric Car",
+      "grid": null,
+      "box": {
+        "x": 0.775,
+        "y": 0.852,
+        "w": 0.06,
+        "h": 0.105
+      },
+      "px": {
+        "x": 1066,
+        "y": 654,
+        "w": 83,
+        "h": 81
+      },
+      "aspect": 1.0247,
+      "palette": [
+        {
+          "hex": "#f6f7f7",
+          "coverage": 0.8019
+        },
+        {
+          "hex": "#4e4e4f",
+          "coverage": 0.0931
+        },
+        {
+          "hex": "#858687",
+          "coverage": 0.0465
+        },
+        {
+          "hex": "#b8b9b9",
+          "coverage": 0.0412
+        },
+        {
+          "hex": "#242424",
+          "coverage": 0.0173
+        }
+      ],
+      "detail": {
+        "energy": 25.7117
+      },
+      "medium": "raster",
+      "plate": "assets/plates/equip-4-icon.png",
+      "text": null
+    },
+    {
+      "id": "equip-4-text",
+      "kind": "text",
+      "note": "Ride-on EV and Electric Drive Platform label",
+      "grid": null,
+      "snap": false,
+      "box": {
+        "x": 0.84,
+        "y": 0.875,
+        "w": 0.135,
+        "h": 0.07
+      },
+      "px": {
+        "x": 1156,
+        "y": 672,
+        "w": 186,
+        "h": 54
+      },
+      "aspect": 3.4444,
+      "palette": [
+        {
+          "hex": "#f6f7f7",
+          "coverage": 0.7991
+        },
+        {
+          "hex": "#0a0a0a",
+          "coverage": 0.1031
+        },
+        {
+          "hex": "#afb0b1",
+          "coverage": 0.0538
+        },
+        {
+          "hex": "#7c7c7e",
+          "coverage": 0.0233
+        },
+        {
+          "hex": "#4e5051",
+          "coverage": 0.0206
+        }
+      ],
+      "detail": {
+        "energy": 51.6569
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 9,
+          "capHeightPx": 17.9,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6565,
+          "advTall": 0.6425,
+          "advX": 0.6705,
+          "gap": 0.0838,
+          "xRatio": 0.7627,
+          "stemW": 0.2112,
+          "contrast": 1.1955,
+          "serif": null,
+          "densTall": 0.6623,
+          "densX": 0.6533,
+          "weight": 0.6623
+        },
+        "widthClass": "normal",
+        "weightClass": "black"
+      }
+    }
+  ],
+  "compSha256": "8c8c730f6e575cdbdbec1d8bb60d04801379a090a3abf004e8bf508596c5c216",
+  "regionsSource": {
+    "path": ".impeccable/build/regions.json",
+    "sha256": "4af6a60c3af6f9fd6d5d0e1c1b0c8fe2125ccfdacf8c54845a90f0309b9d59ea"
+  }
+}
