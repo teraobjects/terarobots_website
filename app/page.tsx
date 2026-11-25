@@ -1,4 +1,5 @@
-﻿import HeroRobot from "../components/HeroRobot";
+﻿import Link from "next/link";
+import HeroRobot from "../components/HeroRobot";
 import SmoothScroll from "../components/SmoothScroll";
 import { ArrowUpRight, ChevronDown } from "lucide-react";
 import Footer, { enquiry } from "../components/Footer";
@@ -23,8 +24,8 @@ export default function Home() {
       <SmoothScroll />
       <a className="skip" href="#main-content">Skip to content</a>
       <header className="mast">
-        <a href="#home"><img width="160" src="/assets/images/logo.webp" alt="TeraRobots India home" /></a>
-        <nav aria-label="Primary"><a href="#equipment">Equipment</a><a href="#capabilities">Capabilities</a><a href="#programs">Lab programs</a><a href="#contact">Contact</a></nav>
+        <a href="#home"><img width="170" src="/assets/images/logo-light.png" alt="TeraRobots India home" /></a>
+        <nav aria-label="Primary"><a href="#equipment">Equipment</a><a href="#capabilities">Capabilities</a><a href="#programs">Lab programs</a><Link href="/speakup">SpeakUP</Link><a href="#contact">Contact</a></nav>
         <a className="action" href={enquiry("Project enquiry")}>Book on WhatsApp <ArrowUpRight size={17} aria-hidden="true" /></a>
       </header>
       <main id="main-content" tabIndex={-1}>
