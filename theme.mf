@@ -1,0 +1,145 @@
+{
+  "manifestVersion": "1.0.0",
+  "name": "terarobots-industry4-theme",
+  "displayName": "TeraRobots India — Industry 4.0 Theme",
+  "version": "1.0.0",
+  "brand": {
+    "name": "TeraRobots India",
+    "tagline": "Powering Industry 4.0 Era",
+    "subtitle": "Empowering Industry 4.0 with Robotics, Automation, IoT, AI, and 3D printing",
+    "domain": "terarobots.in",
+    "location": "Rajagiri Valley Road, Kakkanad, Kochi, Kerala, India",
+    "email": "hrteam@teraobjects.com",
+    "phone": "+91 8089637009"
+  },
+  "colors": {
+    "background": {
+      "primary": "#21132E",
+      "alt": "#40264D",
+      "surface": "#28182E",
+      "glass": "rgba(255, 255, 255, 0.78)",
+      "glassBorder": "rgba(255, 255, 255, 0.9)"
+    },
+    "brand": {
+      "primary": "#EFC858",
+      "primaryHover": "#FFF3DC",
+      "blue": "#0284c7",
+      "cyan": "#06b6d4",
+      "green": "#10b981",
+      "purple": "#8b5cf6",
+      "pink": "#ec4899",
+      "amber": "#f59e0b",
+      "rose": "#f43f5e",
+      "apricot": "#FFBC87",
+      "ember": "#BB644D"
+    },
+    "text": {
+      "main": "#FFF3DC",
+      "muted": "#E2CFE4",
+      "subtle": "#E2CFE4"
+    },
+    "border": {
+      "light": "rgba(226, 232, 240, 0.85)",
+      "dark": "rgba(255, 255, 255, 0.12)"
+    },
+    "badges": {
+      "green": {
+        "bg": "#ecfdf5",
+        "text": "#059669",
+        "border": "rgba(16, 185, 129, 0.2)"
+      },
+      "pink": {
+        "bg": "#fdf2f8",
+        "text": "#db2777",
+        "border": "rgba(236, 72, 153, 0.2)"
+      },
+      "blue": {
+        "bg": "#f0f9ff",
+        "text": "#0284c7",
+        "border": "rgba(2, 132, 199, 0.2)"
+      },
+      "purple": {
+        "bg": "#f5f3ff",
+        "text": "#7c3aed",
+        "border": "rgba(139, 92, 246, 0.2)"
+      }
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "sans": "'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+      "serifItalic": "'Newsreader', 'Playfair Display', Georgia, serif"
+    },
+    "baseSize": "16px",
+    "lineHeight": 1.6,
+    "headings": {
+      "fontWeight": 700,
+      "lineHeight": 1.15,
+      "letterSpacing": "-0.03em"
+    },
+    "italicAccent": {
+      "fontStyle": "italic",
+      "fontWeight": 400,
+      "letterSpacing": "-0.02em"
+    }
+  },
+  "radii": {
+    "sm": "12px",
+    "md": "20px",
+    "lg": "28px",
+    "xl": "36px",
+    "pill": "9999px"
+  },
+  "shadows": {
+    "sm": "0 2px 8px -2px rgba(0, 0, 0, 0.05)",
+    "md": "0 12px 32px -10px rgba(15, 23, 42, 0.07)",
+    "lg": "0 24px 48px -12px rgba(15, 23, 42, 0.12)",
+    "glass": "0 20px 40px -15px rgba(0, 0, 0, 0.08)"
+  },
+  "transitions": {
+    "fast": "0.2s cubic-bezier(0.16, 1, 0.3, 1)",
+    "smooth": "0.35s cubic-bezier(0.16, 1, 0.3, 1)"
+  },
+  "layout": {
+    "containerMaxWidth": "1240px",
+    "containerPaddingX": "24px",
+    "sectionPaddingY": "96px",
+    "sectionPaddingYMobile": "64px"
+  },
+  "assets": {
+    "logo": "/assets/images/logo.webp",
+    "logoPng": "/assets/images/logo.png",
+    "logoIcon": "/assets/images/logo-icon.webp",
+    "logoIconPng": "/assets/images/logo-icon.png",
+    "heroShowcase": "/assets/images/tech-showcase.webp",
+    "vrExperience": "/assets/images/vr-experience.webp",
+    "katVr": "/assets/images/kat-vr.webp",
+    "faqHero": "/assets/images/faq-hero.webp"
+  },
+  "cssVariables": {
+    "--font-sans": "'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+    "--font-serif-italic": "'Newsreader', 'Playfair Display', Georgia, serif",
+    "--color-bg": "#fbfcfd",
+    "--color-bg-alt": "#f4f6f9",
+    "--color-surface": "#ffffff",
+    "--color-surface-glass": "rgba(255, 255, 255, 0.78)",
+    "--color-surface-glass-border": "rgba(255, 255, 255, 0.9)",
+    "--color-primary": "#0f172a",
+    "--color-primary-hover": "#1e293b",
+    "--color-accent-blue": "#0284c7",
+    "--color-accent-cyan": "#06b6d4",
+    "--color-accent-green": "#10b981",
+    "--color-accent-purple": "#8b5cf6",
+    "--color-accent-pink": "#ec4899",
+    "--color-text-main": "#0f172a",
+    "--color-text-muted": "#475569",
+    "--color-text-subtle": "#94a3b8",
+    "--color-border": "rgba(226, 232, 240, 0.85)",
+    "--color-border-dark": "rgba(255, 255, 255, 0.12)",
+    "--radius-sm": "12px",
+    "--radius-md": "20px",
+    "--radius-lg": "28px",
+    "--radius-xl": "36px",
+    "--radius-pill": "9999px"
+  }
+}

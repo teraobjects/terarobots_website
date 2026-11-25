@@ -1,0 +1,112 @@
+{
+  "brand": {
+    "name": "TeraRobots India",
+    "tagline": "Powering Industry 4.0 Era",
+    "positioning": "Empowering Industry 4.0 with Robotics, Automation, IoT, AI, and 3D printing — where the virtual meets the real.",
+    "domain": "terarobots.in",
+    "location": "Rajagiri Valley Road, Kakkanad, Kochi, Kerala, India",
+    "contact": {
+      "email": "hrteam@teraobjects.com",
+      "phone": "+91 8089637009"
+    }
+  },
+  "logos": {
+    "primaryWordmarkWebp": "/assets/images/logo.webp",
+    "primaryWordmarkPng": "/assets/images/logo.png",
+    "iconMarkWebp": "/assets/images/logo-icon.webp",
+    "iconMarkPng": "/assets/images/logo-icon.png",
+    "usageRules": [
+      "Always maintain clear space around the logo equal to the height of the icon mark.",
+      "Use the full wordmark in the floating pill navigation and footer.",
+      "Use the icon mark for favicons, mobile badges, and compact avatars.",
+      "Do not stretch, skew, or recolor the official TeraRobots logo."
+    ]
+  },
+  "palette": [
+    {
+      "name": "Midnight aubergine",
+      "token": "--night",
+      "hex": "#21132E",
+      "usage": "Page canvas and text on mustard buttons"
+    },
+    {
+      "name": "Plum",
+      "token": "--plum",
+      "hex": "#40264D",
+      "usage": "Gradient and secondary surfaces"
+    },
+    {
+      "name": "Mustard",
+      "token": "--mustard",
+      "hex": "#EFC858",
+      "usage": "Headings and booking buttons"
+    },
+    {
+      "name": "Warm ivory",
+      "token": "--ivory",
+      "hex": "#FFF3DC",
+      "usage": "Body text and focus outlines"
+    },
+    {
+      "name": "Pale lilac",
+      "token": "--lilac",
+      "hex": "#E2CFE4",
+      "usage": "Supporting text on dark surfaces"
+    },
+    {
+      "name": "Apricot",
+      "token": "--apricot",
+      "hex": "#FFBC87",
+      "usage": "Links and interactive accents"
+    },
+    {
+      "name": "Ember",
+      "token": "--ember",
+      "hex": "#BB644D",
+      "usage": "Illustration gradient accent"
+    }
+  ],
+  "typography": {
+    "primarySans": {
+      "family": "Plus Jakarta Sans",
+      "weights": [
+        400,
+        500,
+        600,
+        700,
+        800
+      ],
+      "usage": "Headings, UI controls, navigation, body text"
+    },
+    "editorialAccent": {
+      "family": "Newsreader",
+      "style": "italic",
+      "weights": [
+        400,
+        500
+      ],
+      "usage": "Italic emphasis words in hero and section titles (.italic-accent)"
+    }
+  },
+  "imagery": {
+    "heroShowcase": "/assets/images/tech-showcase.webp",
+    "vrExperience": "/assets/images/vr-experience.webp",
+    "katVr": "/assets/images/kat-vr.webp",
+    "faqHero": "/assets/images/faq-hero.webp",
+    "services": [
+      "/assets/images/service-industrial-tours.webp",
+      "/assets/images/service-3d-printing.webp",
+      "/assets/images/service-tech-courses.webp",
+      "/assets/images/service-tech-camps.webp",
+      "/assets/images/service-project-support.webp",
+      "/assets/images/service-workshops-events.webp"
+    ],
+    "partners": [
+      "/assets/images/client-1.webp",
+      "/assets/images/client-2.webp",
+      "/assets/images/client-3.webp",
+      "/assets/images/client-4.webp",
+      "/assets/images/client-5.webp"
+    ]
+  }
+}
