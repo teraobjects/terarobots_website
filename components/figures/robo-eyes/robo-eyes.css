@@ -1,0 +1,56 @@
+/* White ceramic visor head with TeraRobots BrandKit plum/mustard/apricot contrast */
+.robo-eyes .re-head {
+  --anatomy-paper: #faf7ff;
+  --anatomy-top: #ffffff;
+  --anatomy-shade-0: #cfc1e3;
+  --anatomy-shade-1: #dbd0eb;
+  --anatomy-shade-2: #e7dff3;
+  --anatomy-shade-3: #f3eff9;
+  --anatomy-hi: #3b1963;
+  --anatomy-mid: #74519c;
+  --anatomy-lo: #a488c4;
+  --anatomy-faint: #d4c6e6;
+  --anatomy-dot: #3b1963;
+}
+
+.robo-eyes .re-head-front {
+  --anatomy-paper: #ffffff;
+  --anatomy-top: #ffffff;
+  --anatomy-shade-0: #dbd0eb;
+  --anatomy-shade-1: #e4dcf0;
+  --anatomy-shade-2: #eee8f7;
+  --anatomy-shade-3: #f7f4fc;
+  --anatomy-hi: #3b1963;
+  --anatomy-mid: #78559e;
+  --anatomy-lo: #a88dc7;
+  --anatomy-faint: #ddd1eb;
+}
+
+.robo-eyes .re-bezel-reveal {
+  --anatomy-top: #ebe3f5;
+  --anatomy-shade-0: #cfc1e3;
+  --anatomy-shade-1: #d9cde8;
+  --anatomy-shade-2: #e4dbf0;
+  --anatomy-shade-3: #eee8f7;
+}
+
+.robo-eyes .re-visor-face {
+  fill: #ffffff;
+  stroke: none;
+}
+
+.robo-eyes .re-eye {
+  fill: #140821;
+  stroke: #0a0312;
+  stroke-width: 0.45px;
+}
+
+.robo-eyes .re-visor-sensor {
+  fill: #efc858;
+  opacity: 0.85;
+}
+
+.robo-eyes .re-pod-slot {
+  fill: #4b2378;
+  opacity: 0.82;
+}

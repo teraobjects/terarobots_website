@@ -1,4 +1,6 @@
-﻿export function enquiry(subject: string) {
+﻿import Link from "next/link";
+
+export function enquiry(subject: string) {
   const text = `Hello TeraRobots India, I would like to enquire about ${subject}.`;
   return `https://wa.me/918089637009?text=${encodeURIComponent(text)}`;
 }
@@ -13,6 +15,7 @@ export default function Footer() {
           <a href="https://www.instagram.com/terarobots_india/">Instagram</a>
           <a href="https://in.linkedin.com/company/terarobots-india">LinkedIn</a>
           <a href="https://www.youtube.com/@TerarobotsIndia">YouTube</a>
+          <Link href="/careers">Careers &amp; Internships</Link>
         </nav>
       </div>
       <div>

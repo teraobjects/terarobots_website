@@ -1,0 +1,175 @@
+.iso.bk-figure {
+  --anatomy-paper: #3c2254;
+  --anatomy-top: #5d367d;
+  --anatomy-shade-0: #29163d;
+  --anatomy-shade-1: #341d4c;
+  --anatomy-shade-2: #41255d;
+  --anatomy-shade-3: #4e2d6e;
+  --anatomy-face: #3c2254;
+  --anatomy-hi: #e2cfe4;
+  --anatomy-mid: #a486bd;
+  --anatomy-lo: #6c4c8a;
+  --anatomy-faint: #4c3168;
+  --anatomy-lit: #efc858;
+  --anatomy-dot: #fff3dc;
+  --anatomy-halo: #0b0414;
+  --anatomy-halo-opacity: 0.72;
+  --anatomy-weight: 0.74px;
+  --anatomy-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  margin: 1.65rem 0 0;
+  max-width: 420px;
+  width: 100%;
+  background: transparent;
+}
+
+.iso.bk-figure .re-stage {
+  background: transparent;
+  outline: none;
+  cursor: pointer;
+  touch-action: pan-y;
+}
+
+.iso.bk-figure .re-stage:focus-visible {
+  outline: 2px solid #efc858;
+  outline-offset: 6px;
+  border-radius: 10px;
+}
+
+/* Warm Plum Base */
+.iso.bk-figure .bk-plum {
+  --anatomy-paper: #42225e;
+  --anatomy-top: #643988;
+  --anatomy-shade-0: #2c1542;
+  --anatomy-shade-1: #361b50;
+  --anatomy-shade-2: #42225e;
+  --anatomy-shade-3: #512b72;
+  --anatomy-hi: #e2cfe4;
+  --anatomy-mid: #ab8dc9;
+  --anatomy-lo: #755399;
+  --anatomy-faint: #523670;
+  --anatomy-dot: #fff3dc;
+}
+
+/* TeraRobots Royal Violet */
+.iso.bk-figure .bk-violet {
+  --anatomy-paper: #5d34b0;
+  --anatomy-top: #8b6ce6;
+  --anatomy-shade-0: #412185;
+  --anatomy-shade-1: #4e2a99;
+  --anatomy-shade-2: #5d34b0;
+  --anatomy-shade-3: #714ac9;
+  --anatomy-hi: #fff3dc;
+  --anatomy-mid: #d3c2fa;
+  --anatomy-lo: #a083eb;
+  --anatomy-faint: #6f4ec2;
+  --anatomy-dot: #efc858;
+}
+
+/* BrandKit Mustard Gold */
+.iso.bk-figure .bk-mustard {
+  --anatomy-paper: #e3b742;
+  --anatomy-top: #ffe189;
+  --anatomy-shade-0: #a67818;
+  --anatomy-shade-1: #bd8d24;
+  --anatomy-shade-2: #d4a332;
+  --anatomy-shade-3: #e8b842;
+  --anatomy-hi: #2b133d;
+  --anatomy-mid: #6e4810;
+  --anatomy-lo: #8f6019;
+  --anatomy-faint: #b88128;
+  --anatomy-dot: #21132e;
+}
+
+/* Warm Apricot & Ember Copper */
+.iso.bk-figure .bk-apricot {
+  --anatomy-paper: #ef9c6a;
+  --anatomy-top: #ffd2ad;
+  --anatomy-shade-0: #a85038;
+  --anatomy-shade-1: #bd6348;
+  --anatomy-shade-2: #d47958;
+  --anatomy-shade-3: #eb9368;
+  --anatomy-hi: #fff3dc;
+  --anatomy-mid: #ffd0aa;
+  --anatomy-lo: #8c3d29;
+  --anatomy-faint: #c97254;
+  --anatomy-dot: #fff3dc;
+}
+
+/* Warm Ceramic Ivory */
+.iso.bk-figure .bk-ivory {
+  --anatomy-paper: #fbf2e1;
+  --anatomy-top: #fff9ef;
+  --anatomy-shade-0: #cfc0ae;
+  --anatomy-shade-1: #ddd0be;
+  --anatomy-shade-2: #ebe0cf;
+  --anatomy-shade-3: #f6ecdb;
+  --anatomy-hi: #4b2378;
+  --anatomy-mid: #85659c;
+  --anatomy-lo: #ac90bd;
+  --anatomy-faint: #dfd1df;
+  --anatomy-dot: #4b2378;
+}
+
+/* Deep Midnight Aubergine Accent */
+.iso.bk-figure .bk-ink {
+  --anatomy-paper: #231136;
+  --anatomy-top: #371c52;
+  --anatomy-shade-0: #160924;
+  --anatomy-shade-1: #1c0d2c;
+  --anatomy-shade-2: #241238;
+  --anatomy-shade-3: #2d1744;
+  --anatomy-hi: #efc858;
+  --anatomy-mid: #b89bd9;
+  --anatomy-lo: #745599;
+  --anatomy-faint: #462d66;
+  --anatomy-dot: #efc858;
+}
+
+/* Brand wire overrides */
+.iso.bk-figure .bk-wire-apricot {
+  --anatomy-hi: #ffbc87;
+  --anatomy-mid: #ffbc87;
+  --anatomy-lo: #ffbc87;
+  --anatomy-paper: #42225e;
+}
+
+.iso.bk-figure .bk-wire-mustard {
+  --anatomy-hi: #efc858;
+  --anatomy-mid: #efc858;
+  --anatomy-lo: #efc858;
+  --anatomy-paper: #42225e;
+}
+
+.iso.bk-figure .bk-led-mustard circle {
+  fill: #efc858;
+  opacity: 0.95;
+}
+
+.iso.bk-figure .bk-led-apricot circle {
+  fill: #ffbc87;
+  opacity: 0.95;
+}
+
+.iso.bk-figure .bk-led-violet circle {
+  fill: #a78bfa;
+  opacity: 0.95;
+}
+
+.iso.bk-figure .bk-led-ivory circle {
+  fill: #fff3dc;
+  opacity: 0.95;
+}
+
+.iso.bk-figure .bk-scan-ring {
+  fill: none;
+  stroke: #efc858;
+  stroke-width: 1px;
+  stroke-linecap: round;
+}
+
+.iso.bk-figure .bk-scan-glow {
+  fill: rgba(239, 200, 88, 0.12);
+  stroke: #ffbc87;
+  stroke-width: 0.75px;
+}

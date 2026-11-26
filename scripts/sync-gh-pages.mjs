@@ -9,9 +9,18 @@ if (!fs.existsSync(outDir)) {
 }
 
 // Clean previous hashed Next.js static output so stale chunks do not accumulate
-fs.rmSync(path.join(root, '_next'), { recursive: true, force: true });
-fs.rmSync(path.join(root, '404'), { recursive: true, force: true });
-fs.rmSync(path.join(root, 'speakup'), { recursive: true, force: true });
+for (const dir of [
+  '_next',
+  '404',
+  'speakup',
+  'courses',
+  'field-trips',
+  'rentals',
+  'gaming',
+  'careers',
+]) {
+  fs.rmSync(path.join(root, dir), { recursive: true, force: true });
+}
 
 fs.cpSync(outDir, root, { recursive: true, force: true });
 
