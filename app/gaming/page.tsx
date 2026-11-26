@@ -115,8 +115,9 @@ const config: ProductPageConfig = {
         "TeraRobots Experience Center, Next to Magic Cinemas, Rajagiri Valley Road, Kakkanad, Kochi.",
     },
   ],
-  labImage: "/assets/stock/vr-gaming-close.webp",
-  labImageAlt: "Modern standalone VR headset glowing with warm amber and violet studio lighting",
+  labImage: "/assets/images/vr-terarobot-player.webp",
+  labImageAlt:
+    "Visitor wearing a TeraRobot standalone VR headset and holding dual motion controllers",
   labHeading: "Visiting the gaming center",
   details: [
     {
