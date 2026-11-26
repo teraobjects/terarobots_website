@@ -23,8 +23,8 @@ const config: ProductPageConfig = {
     "Bring your school or college group to Kakkanad, Kochi for guided industrial visits, sensor and robotics workshops, and live VR & 3D-printing demonstrations.",
   heroCtaSubject: "Booking an Industrial Visit or Field Trip",
   heroExploreLabel: "Explore visit formats",
-  heroImage: "/assets/equipment/service-robots.png",
-  heroImageAlt: "TeraRobots autonomous delivery and service robot lineup",
+  heroImage: "/assets/images/service-robots-fleet.webp",
+  heroImageAlt: "TeraRobot autonomous delivery and service robot lineup",
   directoryHeading: "Visit & workshop formats",
   directoryIntro:
     "Choose a format suited to your students’ age, curriculum, and batch size.",

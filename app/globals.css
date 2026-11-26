@@ -130,6 +130,9 @@ p { max-width: 65ch; }
 .equipment-list dt,.equipment-list dd { border-top: 1px solid rgba(33, 19, 46, 0.22); margin: 0; padding: 1rem 0; }
 .equipment-list dt { color: #21132e; font-weight: 700; }
 .listing-meta { color: var(--mustard); font-weight: 700; font-size: .92rem; margin: .35rem 0 .45rem; }
+.role-points { margin: .85rem 0 1.25rem; padding-left: 1.15rem; display: grid; gap: .55rem; color: var(--ivory); max-width: 65ch; }
+.role-points li { line-height: 1.58; }
+.role-points strong { color: var(--mustard); }
 .aside-highlight-label { color: var(--mustard); font-weight: 700; margin: 0 0 .35rem; }
 .related-nav { margin-top: 1.5rem; }
 .careers-callout {
@@ -181,6 +184,18 @@ p { max-width: 65ch; }
   object-fit: contain;
   border-radius: 16px;
   filter: drop-shadow(0 24px 32px rgba(10, 4, 20, 0.72));
+}
+#rentals .sub-hero-stage,
+#careers .sub-hero-stage,
+#field-trips .sub-hero-stage {
+  width: clamp(290px, 41vw, 570px);
+  bottom: 4%;
+  right: max(2.5%, calc((100vw - 1340px) / 2));
+}
+#rentals .sub-hero-stage img,
+#careers .sub-hero-stage img,
+#field-trips .sub-hero-stage img {
+  max-height: clamp(320px, 52vh, 500px);
 }
 .lab {
   position: relative;
@@ -255,7 +270,7 @@ p { max-width: 65ch; }
 @media(prefers-reduced-motion: no-preference) {
   html:not(.lenis) { scroll-behavior: smooth; }
   @supports (animation-timeline: view()) {
-    .robot-stage img { animation: drift linear both; animation-timeline: view(); animation-range: exit 0% exit 100%; }
+    .robot-runway { animation: drift linear both; animation-timeline: view(); animation-range: exit 0% exit 100%; }
     @keyframes drift { to { transform: translateY(1rem); } }
   }
 }
@@ -330,6 +345,10 @@ p { max-width: 65ch; }
   margin-top: 1.25rem;
 }
 .robot-stage {
+  --relay-cycle: 14s;
+  --slot-step: 3.5s;
+  --robot-enter-x: -50%;
+  --robot-exit-x: 165%;
   z-index: 2;
   width: clamp(230px, 31vw, 490px);
   position: absolute;
@@ -341,13 +360,122 @@ p { max-width: 65ch; }
   transform: translateX(calc(var(--travel) * 3.5vw));
 }
 .robot-stage::before { display: none; }
-.robot-stage img {
+.robot-runway {
+  position: relative;
+  width: min(100%, calc(clamp(390px, 66vh, 700px) * 1100 / 1430));
+  aspect-ratio: 1100 / 1430;
+  margin-inline: auto;
+}
+.robot-carrier {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transform-origin: 50% 92%;
+  will-change: transform, opacity;
+  animation: robot-relay-slot var(--relay-cycle) linear infinite;
+  animation-delay: calc(var(--slot, 0) * var(--slot-step) * -1);
+}
+.robot-sprite {
+  position: relative;
+  z-index: 2;
   display: block;
   width: 100%;
-  height: auto;
-  max-height: clamp(390px, 66vh, 700px);
+  height: 100%;
   object-fit: contain;
   filter: drop-shadow(0 24px 32px rgba(10, 4, 20, 0.72));
+}
+.robot-wake {
+  position: absolute;
+  z-index: 1;
+  top: 4%;
+  right: var(--wake-right, 50%);
+  width: 148%;
+  height: 92%;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  opacity: 0;
+  transform: scaleX(0.14);
+  transform-origin: 100% 54%;
+  will-change: transform, opacity;
+  animation: robot-wake-slot var(--relay-cycle) linear infinite;
+  animation-delay: calc(var(--slot, 0) * var(--slot-step) * -1);
+}
+.robot-stage[data-paused="true"] .robot-carrier,
+.robot-stage[data-paused="true"] .robot-wake {
+  animation-play-state: paused;
+}
+@keyframes robot-relay-slot {
+  0%, 13.5% {
+    transform: translate3d(0, 0, 0) rotate(0deg) scaleX(1);
+    opacity: 1;
+    animation-timing-function: cubic-bezier(0.32, 0, 0.75, 0.4);
+  }
+  15% {
+    transform: translate3d(-3%, 0, 0) rotate(-1.5deg) scaleX(1);
+    opacity: 1;
+    animation-timing-function: cubic-bezier(0.42, 0, 0.9, 0.35);
+  }
+  18.8% {
+    transform: translate3d(78%, 0, 0) rotate(2.4deg) scaleX(1.03);
+    opacity: 1;
+  }
+  21% {
+    transform: translate3d(var(--robot-exit-x), 0, 0) rotate(3deg) scaleX(1.04);
+    opacity: 0;
+  }
+  21.5%, 92.5% {
+    transform: translate3d(var(--robot-enter-x), 0, 0) rotate(1.6deg) scaleX(1.02);
+    opacity: 0;
+    animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  94.8% {
+    transform: translate3d(calc(var(--robot-enter-x) * 0.42), 0, 0) rotate(0.9deg) scaleX(1.01);
+    opacity: 1;
+    animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg) scaleX(1);
+    opacity: 1;
+  }
+}
+@keyframes robot-wake-slot {
+  0%, 13.5% {
+    transform: scaleX(0.14);
+    opacity: 0;
+  }
+  15.5% {
+    transform: scaleX(0.62);
+    opacity: 0.56;
+  }
+  19% {
+    transform: scaleX(1.22);
+    opacity: 0.68;
+  }
+  21% {
+    transform: scaleX(1.3);
+    opacity: 0;
+  }
+  21.5%, 92.5% {
+    transform: scaleX(1.12);
+    opacity: 0;
+  }
+  94.6% {
+    transform: scaleX(1.04);
+    opacity: 0.62;
+  }
+  97.4% {
+    transform: scaleX(0.62);
+    opacity: 0.36;
+  }
+  100% {
+    transform: scaleX(0.14);
+    opacity: 0;
+  }
+}
+@keyframes robot-relay-slot-reduced {
+  0%, 21.5% { opacity: 1; }
+  24.5%, 97% { opacity: 0; }
+  100% { opacity: 1; }
 }
 .robot-stage figcaption {
   position: absolute;
@@ -370,6 +498,8 @@ p { max-width: 65ch; }
   .careers-callout { max-width: 100%; }
   .fest-links { position: relative; z-index: 2; }
   .robot-stage {
+    --robot-enter-x: -135%;
+    --robot-exit-x: 165%;
     position: relative;
     top: auto;
     right: auto;
@@ -378,18 +508,35 @@ p { max-width: 65ch; }
     margin-inline: auto;
     transform: none;
   }
-  .robot-stage img { max-height: 380px; }
-  .sub-hero-stage {
+  .robot-runway {
+    width: min(100%, calc(380px * 1100 / 1430));
+  }
+  .sub-hero-stage,
+  #rentals .sub-hero-stage,
+  #careers .sub-hero-stage,
+  #field-trips .sub-hero-stage {
     position: relative;
     right: auto;
     bottom: auto;
     width: min(84%, 360px);
     margin-inline: auto;
   }
+  #rentals .sub-hero-stage,
+  #careers .sub-hero-stage,
+  #field-trips .sub-hero-stage {
+    width: min(94%, 440px);
+  }
   .sub-hero-stage img { max-height: 320px; }
 }
 @media(prefers-reduced-motion: reduce) {
   .hero-display, .robot-stage { transform: none; }
+  .robot-wake { display: none; animation: none; }
+  .robot-carrier {
+    will-change: opacity;
+    transform: none;
+    animation: robot-relay-slot-reduced var(--relay-cycle) ease-in-out infinite;
+    animation-delay: calc(var(--slot, 0) * var(--slot-step) * -1);
+  }
   .action, .kit .btn { transition: background-color 150ms var(--ease-out), color 150ms var(--ease-out), border-color 150ms var(--ease-out); }
   .action:active, .kit .btn:active { transform: none; }
   .lab summary svg { transition: none; }

@@ -23,8 +23,9 @@ const config: ProductPageConfig = {
     "Bring autonomous delivery robots, KAT VR stations, racing simulators, RC arenas, and clinical-grade health kiosks directly to your campus tech fest, launch, or venue.",
   heroCtaSubject: "Robot & tech equipment rental enquiry",
   heroExploreLabel: "Browse rental catalog",
-  heroImage: "/assets/equipment/hero-delivery-robot.png",
-  heroImageAlt: "TeraRobots autonomous delivery robot for events",
+  heroImage: "/assets/equipment/rentals-fleet.webp",
+  heroImageAlt:
+    "TeraRobots delivery fleet featuring KEENON W3, KEENON T5, TeraRobots T9, and glass-cabinet delivery robot",
   directoryHeading: "Event & tech-fest catalog",
   directoryIntro:
     "Share your event date, floor space, and audience on WhatsApp to confirm availability and custom package pricing.",
