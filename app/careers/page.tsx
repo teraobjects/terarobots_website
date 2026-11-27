@@ -28,7 +28,7 @@ const projectInternMailto = mailtoApplication(
 );
 
 const salesRepMailto = mailtoApplication(
-  "hr@terarobots.com",
+  "hrteam@teraobjects.com",
   "Application for Sales & Marketing Executive",
   "Hello HR Team,\n\nI am writing to apply for the Sales & Marketing Representative position at TeraRobots India (Kakkanad, Kochi).\n\nName:\nQualification & Experience:\nLanguages Spoken:\nTwo-Wheeler & Valid Licence (Yes/No):\nPhone:\n"
 );
@@ -71,7 +71,7 @@ const applicationFaq = [
   },
   {
     title: "How do I apply for Sales & Marketing Representative?",
-    body: "Apply directly via our active LinkedIn job posting or email your resume to hr@terarobots.com with the subject line \"Application for Sales & Marketing Executive\". Fluent English and Malayalam, willingness to travel for client meetings, and a valid two-wheeler licence are preferred.",
+    body: "Apply directly via our active LinkedIn job posting or email your resume to hrteam@teraobjects.com with the subject line \"Application for Sales & Marketing Executive\". Fluent English and Malayalam, willingness to travel for client meetings, and a valid two-wheeler licence are preferred.",
   },
   {
     title: "Where is the office and lab located?",
@@ -106,9 +106,8 @@ export default function CareersPage() {
                 <strong>Sales &amp; Marketing Representative</strong>.
               </p>
               <p className="careers-cv-line">
-                Jobs:{" "}
-                <a href={salesRepMailto}>hr@terarobots.com</a> · Internships:{" "}
-                <a href={projectInternMailto}>hrteam@teraobjects.com</a>
+                HR &amp; Applications:{" "}
+                <a href="mailto:hrteam@teraobjects.com">hrteam@teraobjects.com</a>
               </p>
             </div>
             <div className="fest-links">
@@ -120,8 +119,8 @@ export default function CareersPage() {
           </div>
           <figure className="sub-hero-stage">
             <img
-              src="/assets/images/service-robots-fleet.webp"
-              alt="TeraRobot autonomous service and delivery robotics lineup"
+              src="/assets/stock/careers-hiring-person.webp"
+              alt="Confident young professional in a blazer holding a portfolio — we are hiring"
             />
           </figure>
         </section>
@@ -167,7 +166,7 @@ export default function CareersPage() {
             <h2 id="jobs-title">Job openings</h2>
             <p>
               Active full-time recruitment in Kakkanad, Kochi. Apply directly on LinkedIn or email your resume to{" "}
-              <a href={salesRepMailto}>hr@terarobots.com</a>.
+              <a href={salesRepMailto}>hrteam@teraobjects.com</a>.
             </p>
           </div>
           <div>
@@ -201,7 +200,7 @@ export default function CareersPage() {
                     Apply on LinkedIn <ExternalLink size={15} aria-hidden="true" />
                   </a>
                   <a href={salesRepMailto}>
-                    Email Resume (hr@terarobots.com) <Mail size={15} aria-hidden="true" />
+                    Email Resume (hrteam@teraobjects.com) <Mail size={15} aria-hidden="true" />
                   </a>
                   <a
                     href={enquiry("Sales & Marketing Representative role at TeraRobots India")}
@@ -250,10 +249,9 @@ export default function CareersPage() {
               </dd>
             </div>
             <div className="spec-row-pair">
-              <dt>HR Contacts</dt>
+              <dt>HR Contact</dt>
               <dd>
-                <a href={salesRepMailto}>hr@terarobots.com</a> (Jobs) ·{" "}
-                <a href={projectInternMailto}>hrteam@teraobjects.com</a> (Project Interns)
+                <a href="mailto:hrteam@teraobjects.com">hrteam@teraobjects.com</a> (Jobs &amp; Project Interns)
               </dd>
             </div>
             <div className="spec-row-pair">
@@ -269,8 +267,8 @@ export default function CareersPage() {
 
         <section className="lab" id="how-to-apply">
           <img
-            src="/assets/stock/delivery-robot.webp"
-            alt="Autonomous multi-tray service robot inside a modern architectural lobby"
+            src="/assets/images/speakup-interview-prep.webp"
+            alt="Candidate reviewing a resume portfolio folder while preparing for an interview"
             loading="lazy"
           />
           <div>
@@ -323,7 +321,7 @@ export default function CareersPage() {
                 >
                   Apply on LinkedIn ↗
                 </a>{" "}
-                · <a href={salesRepMailto}>hr@terarobots.com</a>
+                · <a href={salesRepMailto}>hrteam@teraobjects.com</a>
               </p>
             </figure>
             <figure>
