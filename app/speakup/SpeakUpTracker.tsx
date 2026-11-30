@@ -89,31 +89,6 @@ function sendWebhook(payload: Record<string, unknown>) {
   }
 }
 
-function initMetaPixel(pixelId: string) {
-  if (typeof window === 'undefined' || !pixelId || window.fbq) return;
-  const fbqFn = function (...args: unknown[]) {
-    if (fbqFn.callMethod) {
-      fbqFn.callMethod(...args);
-    } else {
-      fbqFn.queue?.push(args);
-    }
-  } as NonNullable<Window['fbq']>;
-
-  fbqFn.queue = [];
-  fbqFn.loaded = true;
-  fbqFn.version = '2.0';
-  fbqFn.push = fbqFn;
-  window.fbq = fbqFn;
-  window._fbq = fbqFn;
-
-  const script = document.createElement('script');
-  script.async = true;
-  script.src = 'https://connect.facebook.net/en_US/fbevents.js';
-  document.head.appendChild(script);
-
-  window.fbq('init', pixelId);
-}
-
 function emitEvent(
   metaStandardEvent: string | null,
   customEventName: string,
@@ -152,17 +127,6 @@ export default function SpeakUpTracker() {
   useEffect(() => {
     const attribution = readAttribution();
     const params = new URLSearchParams(window.location.search);
-
-    const pixelId =
-      process.env.NEXT_PUBLIC_META_PIXEL_ID ||
-      params.get('pixel_id')?.trim() ||
-      window.TERAROBOTS_PIXEL_ID ||
-      '';
-
-    if (pixelId) {
-      initMetaPixel(pixelId);
-      window.fbq?.('track', 'PageView');
-    }
 
     // Attach real UTM/campaign ref tag to WhatsApp links so enquiries carry source attribution
     const attributedHref = buildSpeakUpWhatsAppHref(attribution);
