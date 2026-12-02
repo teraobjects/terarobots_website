@@ -165,6 +165,11 @@ p, dd, li, blockquote { text-wrap: pretty; }
 .intern-ladder a { display: flex; align-items: center; gap: .75rem; padding: .6rem .9rem; border: 1px solid var(--rule); border-radius: var(--radius-md); color: var(--ivory); font-weight: 700; text-decoration: none; transition: border-color .2s var(--ease-out), background-color .2s var(--ease-out); }
 .intern-ladder a:hover,.intern-ladder a:focus-visible { border-color: var(--mustard); background: rgba(239, 200, 88, .08); }
 .intern-ladder a span { font-size: .8rem; color: var(--night); background: var(--mustard); border-radius: 999px; padding: .15rem .5rem; font-variant-numeric: tabular-nums; }
+.intern-ladder a em { margin-left: auto; font-style: normal; font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--lilac); opacity: .8; }
+.intern-ladder a em.is-open { color: var(--mustard); opacity: 1; }
+.intern-status { display: inline-block; margin-left: .6rem; padding: .1rem .55rem; border: 1px solid var(--rule); border-radius: 999px; color: var(--lilac); font-size: .7rem; letter-spacing: .08em; vertical-align: middle; }
+.intern-status.is-open { border-color: var(--mustard); color: var(--night); background: var(--mustard); }
+.action.is-disabled,.action.is-disabled:hover { background: transparent; color: var(--lilac); border: 1px dashed var(--rule); cursor: not-allowed; opacity: .75; transform: none; }
 .intern-ladder-note { color: var(--lilac); font-size: .95rem; margin: 0 0 1.5rem; }
 .intern-track { scroll-margin-top: 6rem; }
 .intern-track-step { color: var(--apricot); font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; margin: 0 0 .25rem; }

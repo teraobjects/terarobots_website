@@ -34,6 +34,7 @@ type InternshipTrack = {
   id: string;
   step: string;
   name: string;
+  open: boolean;
   summary: string;
   terms: { label: string; value: string }[];
   points: { label: string; text: string }[];
@@ -46,6 +47,7 @@ const internshipTracks: InternshipTrack[] = [
     id: "project-support",
     step: "01",
     name: "Project Support",
+    open: true,
     summary:
       "Bring your own academic or final-year project and build it in our Kakkanad lab with an engineer beside you, any month of the year.",
     terms: [
@@ -73,6 +75,7 @@ const internshipTracks: InternshipTrack[] = [
     id: "lab-intern",
     step: "02",
     name: "Lab Intern",
+    open: false,
     summary:
       "Work alongside the Kakkanad engineering team on in-house builds, hardware prototypes and lab projects across embedded electronics, sensors, IoT, robotics assembly and FDM 3D printing.",
     terms: [
@@ -86,17 +89,18 @@ const internshipTracks: InternshipTrack[] = [
         text: "A short practical task or interview, so every intern gets real bench time.",
       },
       {
-        label: "Apply:",
-        text: "Email your CV or a project summary with your college, degree/semester, interests and preferred start month.",
+        label: "Status:",
+        text: "There is no Lab Intern opening right now. New cohorts will be announced on this page.",
       },
     ],
-    primary: { label: "Apply via Email", href: projectInternMailto },
-    whatsappSubject: "Lab Intern track at TeraRobots Kochi",
+    primary: { label: "Register interest via Email", href: projectInternMailto },
+    whatsappSubject: "the next Lab Intern opening at TeraRobots Kochi",
   },
   {
     id: "paid-intern",
     step: "03",
     name: "Paid Intern",
+    open: false,
     summary:
       "A stipended internship on real product and client work at TeraRobots India, offered by invitation to strong Lab Interns and candidates.",
     terms: [
@@ -107,12 +111,12 @@ const internshipTracks: InternshipTrack[] = [
     points: [
       {
         label: "Intake:",
-        text: "By invitation. Most Paid Interns start as Lab Interns. Strong interns may be considered for full-time roles.",
+        text: "By invitation. Most Paid Interns start as Lab Interns. Strong interns may be considered for full-time roles. There is no Paid Intern opening right now; new openings will be announced on this page.",
       },
     ],
     primary: {
-      label: "Ask about the Paid Intern track",
-      href: enquiry("the Paid Intern track at TeraRobots Kochi"),
+      label: "Ask to be notified on WhatsApp",
+      href: enquiry("being notified about the next Paid Intern opening at TeraRobots Kochi"),
     },
     whatsappSubject: "Paid Intern track at TeraRobots Kochi",
   },
@@ -158,7 +162,7 @@ const labHighlights = [
 const applicationFaq = [
   {
     title: "Which internship track is right for me?",
-    body: "Choose Project Support if you already have an academic or final-year project to build. Choose Lab Intern if you want to join our in-house builds for 4–8 weeks. Paid Intern is by invitation, and most Paid Interns start as Lab Interns.",
+    body: "Project Support is open now: choose it if you already have an academic or final-year project to build. Lab Intern (in-house builds for 4–8 weeks) and Paid Intern (by invitation) have no current openings; new intakes will be announced on this page.",
   },
   {
     title: "Who pays for each internship track?",
@@ -166,7 +170,7 @@ const applicationFaq = [
   },
   {
     title: "How do I apply for an internship?",
-    body: "For Project Support, send your project title, idea and deadline on WhatsApp. For Lab Intern, email your CV or project summary to hrteam@teraobjects.com with your college, degree/semester, interests and preferred start month.",
+    body: "For Project Support, send your project title, idea and deadline on WhatsApp. Lab Intern and Paid Intern are not accepting applications right now; new intakes will be announced on this page.",
   },
   {
     title: "How do I apply for Sales & Marketing Representative?",
@@ -200,9 +204,10 @@ export default function CareersPage() {
             <div className="careers-callout">
               <h2>Bring your final-year project. Finish it in a real lab.</h2>
               <p>
-                Project support runs <strong>any month of the year</strong> in
-                Kakkanad, Kochi. Compare three internship tracks by who pays, how
-                long they run and what you leave with. We are also hiring a
+                Project support is <strong>open now</strong> and runs any month
+                of the year in Kakkanad, Kochi. Compare our internship tracks by
+                who pays, how long they run and what you leave with. We are also
+                hiring a
                 full-time <strong>Sales &amp; Marketing Representative</strong>.
               </p>
               <p className="careers-cv-line">
@@ -238,6 +243,9 @@ export default function CareersPage() {
                   <a href={`#${track.id}`}>
                     <span aria-hidden="true">{track.step}</span>
                     {track.name}
+                    <em className={track.open ? "is-open" : undefined}>
+                      {track.open ? "Open" : "No opening"}
+                    </em>
                   </a>
                 </li>
               ))}
@@ -257,7 +265,12 @@ export default function CareersPage() {
                 aria-labelledby={`${track.id}-title`}
               >
                 <div>
-                  <p className="intern-track-step">Track {track.step}</p>
+                  <p className="intern-track-step">
+                    Track {track.step}
+                    <span className={track.open ? "intern-status is-open" : "intern-status"}>
+                      {track.open ? "Open now" : "No current opening"}
+                    </span>
+                  </p>
                   <h3 id={`${track.id}-title`}>{track.name}</h3>
                   <p className="listing-meta">Kakkanad, Kochi · Robotics, embedded, IoT &amp; 3D printing</p>
                   <p>{track.summary}</p>
@@ -276,6 +289,13 @@ export default function CareersPage() {
                       </li>
                     ))}
                   </ul>
+                  {!track.open ? (
+                    <div className="fest-links">
+                      <span className="action is-disabled" aria-disabled="true">
+                        Applications closed
+                      </span>
+                    </div>
+                  ) : (
                   <div className="fest-links">
                     <a className="action" href={track.primary.href}>
                       {track.primary.label}{" "}
@@ -294,6 +314,7 @@ export default function CareersPage() {
                       </a>
                     )}
                   </div>
+                  )}
                 </div>
               </article>
             ))}
@@ -373,9 +394,9 @@ export default function CareersPage() {
             <div className="spec-row-pair">
               <dt>Internship Tracks</dt>
               <dd>
-                <a href="#project-support">Project Support</a> (student-funded, 2–8 weeks, any month) ·{" "}
-                <a href="#lab-intern">Lab Intern</a> (free, 4–8 weeks) ·{" "}
-                <a href="#paid-intern">Paid Intern</a> (stipend, 3–6 months, by invitation).
+                <a href="#project-support">Project Support</a> (open now: student-funded, 2–8 weeks, any month) ·{" "}
+                <a href="#lab-intern">Lab Intern</a> (free, 4–8 weeks; no current opening) ·{" "}
+                <a href="#paid-intern">Paid Intern</a> (stipend, 3–6 months, by invitation; no current opening).
               </dd>
             </div>
             <div className="spec-row-pair">
@@ -481,7 +502,7 @@ export default function CareersPage() {
             </figure>
             <figure>
               <p className="aside-highlight-label">Internships</p>
-              <p>Project Support · Lab Intern · Paid Intern.</p>
+              <p>Project Support is open now. Lab Intern and Paid Intern: no current opening.</p>
               <p>
                 <a href="#internships">Compare tracks</a> ·{" "}
                 <a href={projectInternMailto}>hrteam@teraobjects.com</a>
