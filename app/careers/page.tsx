@@ -14,18 +14,109 @@ const LINKEDIN_SALES_JOB_URL =
 export const metadata: Metadata = {
   title: "Careers & Internships | TeraRobots India — Kakkanad, Kochi",
   description:
-    "Explore open roles at TeraRobots India in Kakkanad, Kochi: Project Intern opportunities and the Sales & Marketing Representative full-time position.",
+    "Bring your final-year project and finish it in a real robotics lab in Kakkanad, Kochi, any month of the year. Compare three internship tracks (Project Support, Lab Intern, Paid Intern) by who pays, length and what you leave with.",
 };
 
 function mailtoApplication(recipient: string, subject: string, body: string) {
   return `mailto:${recipient}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }
 
+const internApplicationBody = (track: string) =>
+  `Hello HR Team,\n\nI am writing to apply for the ${track} track at TeraRobots India in Kakkanad, Kochi.\n\nName:\nCollege / Degree & Semester:\nArea of Interest (Robotics / Embedded / IoT / 3D Printing):\nPreferred start month:\n`;
+
 const projectInternMailto = mailtoApplication(
   "hrteam@teraobjects.com",
-  "Application: Project Intern — TeraRobots Kochi",
-  "Hello HR Team,\n\nI am writing to apply for the Project Intern role at TeraRobots & TeraObjects in Kakkanad, Kochi.\n\nName:\nCollege / Degree & Semester:\nArea of Interest (Robotics / Embedded / IoT / 3D Printing):\n"
+  "Application: Lab Intern — TeraRobots Kochi",
+  internApplicationBody("Lab Intern")
 );
+
+type InternshipTrack = {
+  id: string;
+  step: string;
+  name: string;
+  summary: string;
+  terms: { label: string; value: string }[];
+  points: { label: string; text: string }[];
+  primary: { label: string; href: string };
+  whatsappSubject: string;
+};
+
+const internshipTracks: InternshipTrack[] = [
+  {
+    id: "project-support",
+    step: "01",
+    name: "Project Support",
+    summary:
+      "Bring your own academic or final-year project and build it in our Kakkanad lab with an engineer beside you, any month of the year.",
+    terms: [
+      { label: "Who pays", value: "Student-funded, quoted after we review your project" },
+      { label: "Length", value: "2–8 weeks, start any month" },
+      { label: "You leave with", value: "Working prototype, demo video, project report, certificate" },
+    ],
+    points: [
+      {
+        label: "How it works:",
+        text: "Share your project title, idea and college deadline on WhatsApp. We scope the hardware, components and lab time, then quote before anything starts. There is no fixed fee until your project is scoped.",
+      },
+      {
+        label: "What we provide:",
+        text: "Bench space, components, embedded and IoT debugging, FDM 3D printing, and one-to-one guidance from the engineering team. The build and the learning stay yours.",
+      },
+    ],
+    primary: {
+      label: "Send your project on WhatsApp",
+      href: enquiry("Project Support for my academic project (title, idea and deadline below)"),
+    },
+    whatsappSubject: "Project Support track at TeraRobots Kochi",
+  },
+  {
+    id: "lab-intern",
+    step: "02",
+    name: "Lab Intern",
+    summary:
+      "Work alongside the Kakkanad engineering team on in-house builds, hardware prototypes and lab projects across embedded electronics, sensors, IoT, robotics assembly and FDM 3D printing.",
+    terms: [
+      { label: "Who pays", value: "Free: no fee and no stipend" },
+      { label: "Length", value: "4–8 weeks, small cohorts" },
+      { label: "You leave with", value: "Internship certificate, LOR on merit" },
+    ],
+    points: [
+      {
+        label: "Selection:",
+        text: "A short practical task or interview, so every intern gets real bench time.",
+      },
+      {
+        label: "Apply:",
+        text: "Email your CV or a project summary with your college, degree/semester, interests and preferred start month.",
+      },
+    ],
+    primary: { label: "Apply via Email", href: projectInternMailto },
+    whatsappSubject: "Lab Intern track at TeraRobots Kochi",
+  },
+  {
+    id: "paid-intern",
+    step: "03",
+    name: "Paid Intern",
+    summary:
+      "A stipended internship on real product and client work at TeraRobots India, offered by invitation to strong Lab Interns and candidates.",
+    terms: [
+      { label: "Who pays", value: "TeraRobots pays a stipend, amount shared with the offer" },
+      { label: "Length", value: "3–6 months" },
+      { label: "You leave with", value: "Paid experience, certificate, LOR on merit" },
+    ],
+    points: [
+      {
+        label: "Intake:",
+        text: "By invitation. Most Paid Interns start as Lab Interns. Strong interns may be considered for full-time roles.",
+      },
+    ],
+    primary: {
+      label: "Ask about the Paid Intern track",
+      href: enquiry("the Paid Intern track at TeraRobots Kochi"),
+    },
+    whatsappSubject: "Paid Intern track at TeraRobots Kochi",
+  },
+];
 
 const salesRepMailto = mailtoApplication(
   "hrteam@teraobjects.com",
@@ -66,8 +157,16 @@ const labHighlights = [
 
 const applicationFaq = [
   {
-    title: "How do I apply for Project Intern?",
-    body: "Send your CV or project summary to hrteam@teraobjects.com with your college, degree/semester, and areas of interest across robotics, embedded systems, IoT, or 3D printing—or start a conversation on WhatsApp.",
+    title: "Which internship track is right for me?",
+    body: "Choose Project Support if you already have an academic or final-year project to build. Choose Lab Intern if you want to join our in-house builds for 4–8 weeks. Paid Intern is by invitation, and most Paid Interns start as Lab Interns.",
+  },
+  {
+    title: "Who pays for each internship track?",
+    body: "Project Support is student-funded: we quote after reviewing your project on WhatsApp, and nothing is charged before scoping. Lab Intern is free, with no fee and no stipend. Paid Intern carries a stipend from TeraRobots, shared with the offer.",
+  },
+  {
+    title: "How do I apply for an internship?",
+    body: "For Project Support, send your project title, idea and deadline on WhatsApp. For Lab Intern, email your CV or project summary to hrteam@teraobjects.com with your college, degree/semester, interests and preferred start month.",
   },
   {
     title: "How do I apply for Sales & Marketing Representative?",
@@ -99,11 +198,12 @@ export default function CareersPage() {
               <span className="hero-location">&amp; Internships.</span>
             </h1>
             <div className="careers-callout">
-              <h2>Current openings in Kakkanad, Kochi</h2>
+              <h2>Bring your final-year project. Finish it in a real lab.</h2>
               <p>
-                We are welcoming applications for our student{" "}
-                <strong>Project Intern</strong> track and hiring a full-time{" "}
-                <strong>Sales &amp; Marketing Representative</strong>.
+                Project support runs <strong>any month of the year</strong> in
+                Kakkanad, Kochi. Compare three internship tracks by who pays, how
+                long they run and what you leave with. We are also hiring a
+                full-time <strong>Sales &amp; Marketing Representative</strong>.
               </p>
               <p className="careers-cv-line">
                 HR &amp; Applications:{" "}
@@ -111,10 +211,10 @@ export default function CareersPage() {
               </p>
             </div>
             <div className="fest-links">
-              <a className="action" href="#jobs">
-                View open job on LinkedIn <ArrowUpRight size={16} aria-hidden="true" />
+              <a className="action" href="#internships">
+                Compare internship tracks <ArrowUpRight size={16} aria-hidden="true" />
               </a>
-              <a href="#internships">Project Internships</a>
+              <a href="#jobs">Sales &amp; Marketing job</a>
             </div>
           </div>
           <figure className="sub-hero-stage">
@@ -129,35 +229,74 @@ export default function CareersPage() {
           <div className="services-intro">
             <h2 id="internships-title">Internships</h2>
             <p>
-              Apply for our Kakkanad student internship by emailing{" "}
-              <a href={projectInternMailto}>hrteam@teraobjects.com</a> or messaging our lab team on WhatsApp.
+              Three tracks, one working lab. Each one states who pays, how long
+              it runs and what you take back to college.
+            </p>
+            <ol className="intern-ladder" aria-label="How the internship tracks connect">
+              {internshipTracks.map((track) => (
+                <li key={track.id}>
+                  <a href={`#${track.id}`}>
+                    <span aria-hidden="true">{track.step}</span>
+                    {track.name}
+                  </a>
+                </li>
+              ))}
+            </ol>
+            <p className="intern-ladder-note">
+              Start with your own project, join our in-house builds, then earn a
+              stipended place.
             </p>
             <ServoArmFigure />
           </div>
           <div>
-            <article className="service-listing">
-              <div>
-                <h3>Project Intern</h3>
-                <p className="listing-meta">
-                  Kakkanad, Kochi · Student Internship / Project Support
-                </p>
-                <p>
-                  Work alongside the Kakkanad engineering team on student builds, hardware prototypes, and lab projects across embedded electronics, sensors, IoT systems, robotics assembly, and FDM 3D printing.
-                </p>
-                <div className="fest-links">
-                  <a href={projectInternMailto}>
-                    Apply via Email <Mail size={15} aria-hidden="true" />
-                  </a>
-                  <a
-                    href={enquiry("Project Intern opportunity at TeraRobots Kochi")}
-                    aria-label="Enquire on WhatsApp about the Project Intern role"
-                  >
-                    Enquire on WhatsApp{" "}
-                    <ArrowUpRight size={15} aria-hidden="true" />
-                  </a>
+            {internshipTracks.map((track) => (
+              <article
+                className="service-listing intern-track"
+                id={track.id}
+                key={track.id}
+                aria-labelledby={`${track.id}-title`}
+              >
+                <div>
+                  <p className="intern-track-step">Track {track.step}</p>
+                  <h3 id={`${track.id}-title`}>{track.name}</h3>
+                  <p className="listing-meta">Kakkanad, Kochi · Robotics, embedded, IoT &amp; 3D printing</p>
+                  <p>{track.summary}</p>
+                  <dl className="intern-terms">
+                    {track.terms.map((term) => (
+                      <div key={term.label}>
+                        <dt>{term.label}</dt>
+                        <dd>{term.value}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                  <ul className="role-points">
+                    {track.points.map((point) => (
+                      <li key={point.label}>
+                        <strong>{point.label}</strong> {point.text}
+                      </li>
+                    ))}
+                  </ul>
+                  <div className="fest-links">
+                    <a className="action" href={track.primary.href}>
+                      {track.primary.label}{" "}
+                      {track.primary.href.startsWith("mailto:") ? (
+                        <Mail size={15} aria-hidden="true" />
+                      ) : (
+                        <ArrowUpRight size={15} aria-hidden="true" />
+                      )}
+                    </a>
+                    {track.primary.href.startsWith("mailto:") && (
+                      <a
+                        href={enquiry(track.whatsappSubject)}
+                        aria-label={`Enquire on WhatsApp about the ${track.name} track`}
+                      >
+                        Enquire on WhatsApp <ArrowUpRight size={15} aria-hidden="true" />
+                      </a>
+                    )}
+                  </div>
                 </div>
-              </div>
-            </article>
+              </article>
+            ))}
           </div>
         </section>
 
@@ -232,8 +371,12 @@ export default function CareersPage() {
           </div>
           <dl className="equipment-list">
             <div className="spec-row-pair">
-              <dt>Internship Track</dt>
-              <dd>Project Intern — Student hardware, embedded, IoT, robotics &amp; 3D printing projects.</dd>
+              <dt>Internship Tracks</dt>
+              <dd>
+                <a href="#project-support">Project Support</a> (student-funded, 2–8 weeks, any month) ·{" "}
+                <a href="#lab-intern">Lab Intern</a> (free, 4–8 weeks) ·{" "}
+                <a href="#paid-intern">Paid Intern</a> (stipend, 3–6 months, by invitation).
+              </dd>
             </div>
             <div className="spec-row-pair">
               <dt>Open Job</dt>
@@ -301,6 +444,18 @@ export default function CareersPage() {
               together live delivery robots, autonomous drones, FDM 3D printing,
               and interactive VR stations under one roof.
             </p>
+            <p>
+              Students already learn on our floor. Adi Shankara Institute of
+              Engineering &amp; Technology records a visit to TeraRobots on 3 June
+              2026, and our team has demonstrated robotics, drones and 3D printing
+              at JAIN Kochi’s Deeksharambh 2026 and Chinmaya Vishwavidyapeeth’s
+              RoboXhibits.
+            </p>
+            <p>
+              <a href="https://www.adishankara.ac.in/artificial-intelligence-and-data-science/event-details/industrial-visit-to-terarobots-kochi">
+                View Adi Shankara Institute’s event record
+              </a>
+            </p>
             <p className="related-nav">
               Explore also:{" "}
               <Link href="/courses">Student Courses &amp; Projects</Link> ·{" "}
@@ -325,9 +480,10 @@ export default function CareersPage() {
               </p>
             </figure>
             <figure>
-              <p className="aside-highlight-label">Internship</p>
-              <p>Project Intern — Student projects &amp; engineering builds.</p>
+              <p className="aside-highlight-label">Internships</p>
+              <p>Project Support · Lab Intern · Paid Intern.</p>
               <p>
+                <a href="#internships">Compare tracks</a> ·{" "}
                 <a href={projectInternMailto}>hrteam@teraobjects.com</a>
               </p>
             </figure>

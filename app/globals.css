@@ -159,6 +159,22 @@ p, dd, li, blockquote { text-wrap: pretty; }
 .role-points strong { color: var(--mustard); }
 .aside-highlight-label { color: var(--mustard); font-weight: 700; margin: 0 0 .35rem; }
 .related-nav { margin-top: 1.5rem; }
+.intern-ladder { list-style: none; margin: 1.5rem 0 .6rem; padding: 0; display: grid; gap: .5rem; counter-reset: none; }
+.intern-ladder li { position: relative; }
+.intern-ladder li + li::before { content: ""; position: absolute; left: 1.15rem; top: -.5rem; height: .5rem; border-left: 2px dashed var(--rule); }
+.intern-ladder a { display: flex; align-items: center; gap: .75rem; padding: .6rem .9rem; border: 1px solid var(--rule); border-radius: var(--radius-md); color: var(--ivory); font-weight: 700; text-decoration: none; transition: border-color .2s var(--ease-out), background-color .2s var(--ease-out); }
+.intern-ladder a:hover,.intern-ladder a:focus-visible { border-color: var(--mustard); background: rgba(239, 200, 88, .08); }
+.intern-ladder a span { font-size: .8rem; color: var(--night); background: var(--mustard); border-radius: 999px; padding: .15rem .5rem; font-variant-numeric: tabular-nums; }
+.intern-ladder-note { color: var(--lilac); font-size: .95rem; margin: 0 0 1.5rem; }
+.intern-track { scroll-margin-top: 6rem; }
+.intern-track-step { color: var(--apricot); font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; margin: 0 0 .25rem; }
+.intern-terms { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; margin: 1.1rem 0 .4rem; background: var(--rule); border: 1px solid var(--rule); border-radius: var(--radius-md); overflow: hidden; }
+.intern-terms > div { background: rgba(19, 9, 33, .56); padding: .8rem .9rem; }
+.intern-terms dt { color: var(--mustard); font-size: .75rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; margin-bottom: .3rem; }
+.intern-terms dd { margin: 0; color: var(--ivory); font-weight: 600; line-height: 1.4; }
+@media (max-width: 720px) {
+  .intern-terms { grid-template-columns: 1fr; }
+}
 .careers-callout {
   margin: 1.35rem 0 1.45rem;
   max-width: min(46ch, 54%);
